@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-11-30T19:47:40.853Z",
+    "nextMarketOpenMadrid": "2026-12-01T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 57,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 632.17,
+            "previousClose": 628.96,
+            "changeRatio": 0.005103663190027859,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:13.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": 0.09333333333333332,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Meta Offers EU Fixes to Head Off a Possible DSA Fine",
+                "sentiment": -0.4
+              },
+              {
+                "text": "AMD Stock Is Positioned for a Major Rally in 2027",
+                "sentiment": 0.6
+              },
+              {
+                "text": "YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave Reportedly Launches $4.3B Loan Sale To Finance Nvidia GPUs",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave and Nebius Stocks Are Jumping. Why the Neoclouds Have More Hurdles to Clear.",
+                "sentiment": 0
+              },
+              {
+                "text": "Everyone stopped talking about Meta's Muse AI. The usage data tells a different story.",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave launches $4.3 billion Meta-backed loan with investment-grade rating expected",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave Rises 5% on Cheaper $4.3 Billion Loan Backed by Its Meta Contract",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+                "sentiment": 0.4
+              },
+              {
+                "text": "The AI chip war has become a tale of two CEOs",
+                "sentiment": 0
+              },
+              {
+                "text": "Wall Street’s AI Borrowing Binge Looks Like the Telecom Boom. Here’s How That One Ended.",
+                "sentiment": 0
+              },
+              {
+                "text": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta's Muse AI agent is winning over holiday shoppers this year",
+                "sentiment": 0.4
+              },
+              {
+                "text": "10 Big Funds Bought Goldman Sachs Last Quarter, While 10 Sold. Who’s Right?",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.803Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 65,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 257.95,
+            "previousClose": 254.12,
+            "changeRatio": 0.01507161970722487,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:16.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": 0.06666666666666667,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Amazon Stocks Rise 1.31% as AWS Launches AI Docs, Sheets and Slides",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Amazon.com (AMZN) Raises New Debt To Fund 2026 AI Infrastructure Buildout",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Top Midday Stories: Nvidia Expands National Security, Export Control Compliance Programs; Amazon Reportedly to Sell AI Chips to Outside Customers",
+                "sentiment": 0
+              },
+              {
+                "text": "Why We Keep Launching So Much Stuff Into Space",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: “10 to 100 Times More Inference” Is Coming, Says the CEO Behind Grammarly. Good News for Nvidia",
+                "sentiment": 0
+              },
+              {
+                "text": "Bill Ackman Sees “Bull Run” To End 2026, As Stocks Look “Pretty Cheap.” His Fund Had Over $6 Billion In These 3 Tech Stocks",
+                "sentiment": 0
+              },
+              {
+                "text": "Did You Already Miss Target Stock?",
+                "sentiment": -0.8
+              },
+              {
+                "text": "Own Amazon Stock? Watch Its Free Cash Flow",
+                "sentiment": 0
+              },
+              {
+                "text": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+                "sentiment": 0
+              },
+              {
+                "text": "Online Shoppers Spend a Record $13.1 Billion on Black Friday",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+                "sentiment": 0.4
+              },
+              {
+                "text": "$1 Million In Amazon: 557 Straight Closes Below Cost",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
+                "sentiment": 0
+              },
+              {
+                "text": "Jeff Bezos Reportedly Sees Amazon’s AI Chips Becoming Its Fourth Pillar. Andy Jassy Says It Has Over $225 Billion In Trainium Commitments, As Controversy Continues To Plague Nvidia",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon leads big AI stocks on technical setup",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.851Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 45,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 354.55,
+            "previousClose": 358.54,
+            "changeRatio": -0.01112846544318628,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": 0.12666666666666665,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+                "sentiment": 0
+              },
+              {
+                "text": "Sports Technology - Global Strategic Business Report 2026: Capitalize on 18.7% CAGR and a US$57.5 Billion Market by 2032; Benchmark Apple, Cisco, IBM, Adidas AG and Samsung",
+                "sentiment": 0
+              },
+              {
+                "text": "Citi’s Top Global Smartphone Stocks to Watch in a Downcycle",
+                "sentiment": 0
+              },
+              {
+                "text": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+                "sentiment": 0
+              },
+              {
+                "text": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+                "sentiment": 0
+              },
+              {
+                "text": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is “Still Being Underestimated”",
+                "sentiment": 0.5
+              },
+              {
+                "text": "Can Qualcomm Keep Paying More Than It Brings In?",
+                "sentiment": 0
+              },
+              {
+                "text": "Postmedia Announces Partnership with Apple for Siri AI",
+                "sentiment": 0.4
+              },
+              {
+                "text": "USA TODAY Co. Announces Partnership With Apple to Integrate News Content Into Siri AI",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Is Apple Stock Still a Buy After Its 32% Run?",
+                "sentiment": 0
+              },
+              {
+                "text": "What Has Apple Stopped Talking About?",
+                "sentiment": 0
+              },
+              {
+                "text": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+                "sentiment": 0
+              },
+              {
+                "text": "Memory Costs Hand Apple 57% of U.S. Smartphone Shipments. That’s a Problem for Qualcomm",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today: Tech Futures Rally But Nvidia Slides Ahead Of Jensen Huang Testimony (Live Coverage)",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Ex-Apple veterans hit $2.2B valuation with backing from Arm for AI chip startup",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.804Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 77,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 292.54,
+            "previousClose": 274.96,
+            "changeRatio": 0.06393657259237723,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": 0.05333333333333334,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
+                "sentiment": 0
+              },
+              {
+                "text": "Google stock jumps amid plan to make Search a 'personal knowledge agent'",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+                "sentiment": 0
+              },
+              {
+                "text": "Market Chatter: Google DeepMind Credits Recursive Self-Improvement for Recent AI Advances",
+                "sentiment": 0
+              },
+              {
+                "text": "YouTube Nears the Largest Settlement Ever With US School Districts. Alphabet Can Easily Afford It",
+                "sentiment": 0
+              },
+              {
+                "text": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
+                "sentiment": 0
+              },
+              {
+                "text": "Wait for $125–$135 to Buy Nvidia If Margins Slide to 68%",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Global Edge Artificial Intelligence (AI) Processor Market Report 2026 | Capitalize on 18.3% CAGR Through 2030 as NVIDIA, Intel, Qualcomm and NXP Accelerate Low-Power On-Device AI",
+                "sentiment": 0
+              },
+              {
+                "text": "Has Alphabet's New Profit Turned Into Cash Yet?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today: Dow Up, Nvidia Dips Ahead Of Jensen Huang Testimony; Chip Stocks Pop (Live Coverage)",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Wall Street’s AI Borrowing Binge Looks Like the Telecom Boom. Here’s How That One Ended.",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
+                "sentiment": 0
+              },
+              {
+                "text": "Broadcom Steals Spotlight From Nvidia as Morgan Stanley’s Favorite Chip Stock",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.853Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 41,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 486.1,
+            "previousClose": 492.85,
+            "changeRatio": -0.013695850664502383,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": 0.013333333333333338,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
+                "sentiment": -1
+              },
+              {
+                "text": "AMD Stock Is Positioned for a Major Rally in 2027",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Microsoft Has Grown Its Dividend Over 650% Since 2009. These 3 Tech Stocks Keep Paying More",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+                "sentiment": 0
+              },
+              {
+                "text": "Jim Chanos Says IREN’s Higher AI Contract Prices “Never Actually Show Up” in Its Financials",
+                "sentiment": 0.3
+              },
+              {
+                "text": "Bill Ackman Sees “Bull Run” To End 2026, As Stocks Look “Pretty Cheap.” His Fund Had Over $6 Billion In These 3 Tech Stocks",
+                "sentiment": 0
+              },
+              {
+                "text": "Own Amazon Stock? Watch Its Free Cash Flow",
+                "sentiment": 0
+              },
+              {
+                "text": "Advanced RISC Machine (ARM) Microprocessor Global Market Report 2026 | Capitalize on AI, Edge and Data Centers as Arm, NVIDIA, Qualcomm and Apple Target $19.89B by 2030",
+                "sentiment": 0
+              },
+              {
+                "text": "Jensen Huang heads to Capitol Hill as Lisa Su stacks wins",
+                "sentiment": 0.4
+              },
+              {
+                "text": "The AI chip war has become a tale of two CEOs",
+                "sentiment": 0
+              },
+              {
+                "text": "Should You Pick Palantir Stock Over Its Competitors?",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Will Reportedly Make Neoclouds Disclose Customer Demand Before It Allocates GPUs. Here’s Who Wins",
+                "sentiment": 0.3
+              },
+              {
+                "text": "$1 Million In Amazon: 557 Straight Closes Below Cost",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon takes aim at Microsoft and Nvidia as its cloud conference kicks off",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.849Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 55,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 150.96,
+            "previousClose": 150.49,
+            "changeRatio": 0.0031231311050568065,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:16.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": 0.013333333333333334,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Nvidia Stocks Slip 1.28% as Huang Faces Capitol Hill Week and GTC DC Opens",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
+                "sentiment": -1
+              },
+              {
+                "text": "Hedge fund data shows positioning repair, not conviction",
+                "sentiment": 0
+              },
+              {
+                "text": "Is the Bottom in for Stocks? Lessons from the 2018 Selloff.",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia weighs sweeping board changes after criticism over Jensen Huang saga",
+                "sentiment": 0
+              },
+              {
+                "text": "The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
+                "sentiment": 0
+              },
+              {
+                "text": "AMD Stock Is Positioned for a Major Rally in 2027",
+                "sentiment": 0.6
+              },
+              {
+                "text": "The INTW 2X Intel ETF Just Gained 26% in a Week. Could the Bulls Double Their Money With This Leveraged INTC Fund?",
+                "sentiment": 0
+              },
+              {
+                "text": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+                "sentiment": 0
+              },
+              {
+                "text": "3 Reasons XRP Could Bounce Back in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Applied Materials Is Up 32% This Year. Can AMAT Stock Get Back to $400?",
+                "sentiment": 0.2
+              },
+              {
+                "text": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+                "sentiment": 0
+              },
+              {
+                "text": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Gets Another Trump Boost. It Isn’t Helping the Stock This Time.",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Anthropic Stock: Is It a Great Buy While It's Under $100?",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.852Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 76,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 411.68,
+            "previousClose": 400,
+            "changeRatio": 0.029200000000000018,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 732.68,
+            "previousClose": 728.32,
+            "changeRatio": 0.0059863796133566285,
+            "source": "finnhub",
+            "asOf": "2026-11-30T19:47:15.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": 0.09333333333333335,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic, Sandisk, Tesla, Bloom Energy, Palo Alto, and More Stocks That Explain Today’s Market",
+                "sentiment": 0
+              },
+              {
+                "text": "SpaceX and Tesla merger chatter is heating up. Here's how Musk's companies already work together.",
+                "sentiment": 0.2
+              },
+              {
+                "text": "The SpaceX-Tesla Merger Could Happen This Year. 4 Questions Investors Need Answered.",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla shares rally as SpaceX merger talks advance",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Tesla Rises 2% on SpaceX Deal Report as CLSA Says Pair Is “Speeding Towards a Merger”",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Worst CEOs Of 2026: Rivian’s RJ Scaringe",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Elon Musk's companies are one big AI bet, but is Grok falling behind?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Tesla At $400 Is A Bet, Not Today's Cash",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk Calls Optimus Tesla’s “Finest Product Ever.” Tesla Just Filed to Buy a Machine Maker’s Assets to Build It",
+                "sentiment": 0
+              },
+              {
+                "text": "Jason Calacanis Pencils “$500k in Total Revenue” per Robotaxi. That’s the Math Behind Uber’s 35,000 Lucids",
+                "sentiment": 0
+              },
+              {
+                "text": "Was Tesla Stock's Friday Rise Mostly Tesla's Own?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+                "sentiment": 0
+              },
+              {
+                "text": "Asian markets extend gains as tech firms build on recovery",
+                "sentiment": 0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-11-30T19:47:40.847Z"
+      }
+    ]
+  }
+]
