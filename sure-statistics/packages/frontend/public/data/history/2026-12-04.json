@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-12-04T06:52:05.316Z",
+    "nextMarketOpenMadrid": "2026-12-04T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 27,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 627.51,
+            "previousClose": 646.3,
+            "changeRatio": -0.029073185827015263,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": 0.03333333333333333,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+                "sentiment": 0
+              },
+              {
+                "text": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Stock Could Post Only Its 3rd Full-Year Loss as a Public Company. History Says What Came Next.",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Tsubakimoto Chain And 2 Other Top Undervalued Stocks To Watch",
+                "sentiment": 0
+              },
+              {
+                "text": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Meta Announces Quarterly Cash Dividend",
+                "sentiment": 0
+              },
+              {
+                "text": "Aptos points to its post-quantum plan amid encryption fears",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Nvidia admits its chips reach China: What that costs shareholders",
+                "sentiment": 0
+              },
+              {
+                "text": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+                "sentiment": 0.2
+              },
+              {
+                "text": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Market Sell-Off: 2 Consumer Tech Giants Trading Below 20 Times Forward Earnings",
+                "sentiment": 0
+              },
+              {
+                "text": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+                "sentiment": 0
+              },
+              {
+                "text": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
+                "sentiment": 0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.299Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 40,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 258.78,
+            "previousClose": 262.47,
+            "changeRatio": -0.014058749571379793,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": 0.08666666666666668,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+                "sentiment": 0.8
+              },
+              {
+                "text": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+                "sentiment": 0
+              },
+              {
+                "text": "LUMIQ Launches ClaimsCone 360, Built on AWS, to Bring Agentic AI to the Full Insurance Claims Lifecycle across P&C, Motor, Life and General Insurance",
+                "sentiment": 0
+              },
+              {
+                "text": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+                "sentiment": 0
+              },
+              {
+                "text": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+                "sentiment": 0
+              },
+              {
+                "text": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+                "sentiment": -1
+              },
+              {
+                "text": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Commvault Stock And Its New Cloud Recovery Features Explained",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.",
+                "sentiment": 0
+              },
+              {
+                "text": "Twitch names former Google exec, Discord Chair Gilltett as CEO",
+                "sentiment": 0
+              },
+              {
+                "text": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill: sources",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Allegiant Air just announced a major upgrade for future flyers",
+                "sentiment": 0.8
+              },
+              {
+                "text": "EBay Is Back, Just in Time for the Holiday Shopping Season",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.283Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 41,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 346.85,
+            "previousClose": 350.95,
+            "changeRatio": -0.01168257586550781,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": 0.026666666666666672,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+                "sentiment": -0.1
+              },
+              {
+                "text": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+                "sentiment": -1
+              },
+              {
+                "text": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+                "sentiment": -0.1
+              },
+              {
+                "text": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+                "sentiment": 0
+              },
+              {
+                "text": "Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "This iShares ETF Packs Five Factors Into One Fund for 0.08% a Year, or $8 on $10,000",
+                "sentiment": 0
+              },
+              {
+                "text": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+                "sentiment": 0
+              },
+              {
+                "text": "The Best Dividend Stocks To Buy Now",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic Eyes New High After Joint Statement",
+                "sentiment": 0
+              },
+              {
+                "text": "What Will Greg Abel Do With Berkshire Hathaway's $377.4 Billion Cash Pile After Warren Buffett?",
+                "sentiment": 0
+              },
+              {
+                "text": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
+                "sentiment": 0
+              },
+              {
+                "text": "Dave Ramsey Knows People Who Sold Their Companies to Warren Buffett. Here's What Buffett Did Next",
+                "sentiment": 0
+              },
+              {
+                "text": "Mark Cuban Once Picked Up Warren Buffett’s Dairy Queen Tab: ‘Nothing Was Better Than Eating Ice Cream and Talking About Everything’",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.273Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 50,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 291.71,
+            "previousClose": 291.63,
+            "changeRatio": 0.0002743202002536916,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": -0.06666666666666665,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+                "sentiment": 0.8
+              },
+              {
+                "text": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+                "sentiment": -0.2
+              },
+              {
+                "text": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+                "sentiment": 0
+              },
+              {
+                "text": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+                "sentiment": 0
+              },
+              {
+                "text": "Google Is Planning Its Next Big Move for Search in 2027: A Personal AI Agent That Knows You and Acts on Your Behalf: Report",
+                "sentiment": 0
+              },
+              {
+                "text": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+                "sentiment": -1
+              },
+              {
+                "text": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Bitcoin crashes to its lowest since August 2024",
+                "sentiment": -1
+              },
+              {
+                "text": "Twitch names former Google exec, Discord Chair Gilltett as CEO",
+                "sentiment": 0
+              },
+              {
+                "text": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
+                "sentiment": 0
+              },
+              {
+                "text": "Google-recognized token rallies amid crypto's quantum crash",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Waymo Reportedly Eyes $140B Valuation In Employee Tender Talks Amid Rising Competition, Regulatory Scrutiny",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+                "sentiment": 0.1
+              },
+              {
+                "text": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Blackstone, Sequoia Looking to Lead Waymo Tender at $140B Price Tag",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.316Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 35,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 467.11,
+            "previousClose": 476.54,
+            "changeRatio": -0.01978847525915979,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": 0.020000000000000004,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+                "sentiment": 0.8
+              },
+              {
+                "text": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+                "sentiment": 0
+              },
+              {
+                "text": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
+                "sentiment": -1
+              },
+              {
+                "text": "The NSA Just Issued the Most Dire Warning of This Year. 2 Cybersecurity Stocks Poised to Profit From the Panic.",
+                "sentiment": -0.1
+              },
+              {
+                "text": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
+                "sentiment": 0
+              },
+              {
+                "text": "SendTech Launches Three Free Email Deliverability Tools to Test Inbox Placement Across Google and Microsoft",
+                "sentiment": 0
+              },
+              {
+                "text": "Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Stocks Recover from Bitcoin Selloff as Cybersecurity Stocks and Chipmakers Rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "This iShares ETF Packs Five Factors Into One Fund for 0.08% a Year, or $8 on $10,000",
+                "sentiment": 0
+              },
+              {
+                "text": "5 Best Dow Jones Stocks To Buy Right Now",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic Eyes New High After Joint Statement",
+                "sentiment": 0
+              },
+              {
+                "text": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future",
+                "sentiment": 0.1
+              },
+              {
+                "text": "01 Quantum Ahead of the Curve as AI Reshapes the Global Cybersecurity Landscape",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.290Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 44,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 150.57,
+            "previousClose": 151.72,
+            "changeRatio": -0.007579752175059357,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": -0.013333333333333327,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+                "sentiment": -0.5
+              },
+              {
+                "text": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+                "sentiment": 0
+              },
+              {
+                "text": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
+                "sentiment": 0.4
+              },
+              {
+                "text": "AP Top Financial News at 12:36 a.m. EST",
+                "sentiment": 0
+              },
+              {
+                "text": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason",
+                "sentiment": 0
+              },
+              {
+                "text": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+                "sentiment": 0
+              },
+              {
+                "text": "3 US Industrial Stocks Built for the AI Infrastructure Shift",
+                "sentiment": 0
+              },
+              {
+                "text": "With the World's Biggest Tech Stocks Down as Much as 57%, Here's What the Most Popular Market Indicators Are Signaling",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Bitcoin's Plunge on Quantum Fears Is a Warning, Not a Reason to Sell",
+                "sentiment": -0.6
+              },
+              {
+                "text": "China’s MiniMax surges after release of new M4 AI model",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Jeff Bezos Says People Are ‘Sleeping’ On Amazon’s Chip Business as New Open-Weight AI Model Takes Aim At Nvidia, Chinese Rivals",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.311Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 49,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 424.76,
+            "previousClose": 424.59,
+            "changeRatio": 0.0004003862549754255,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 739.18,
+            "previousClose": 738.86,
+            "changeRatio": 0.0004330996399858381,
+            "source": "finnhub",
+            "asOf": "2026-12-03T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": -0.12000000000000002,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+                "sentiment": 0
+              },
+              {
+                "text": "SpaceX is at the center of Wall Street's wildest deal talk",
+                "sentiment": 0
+              },
+              {
+                "text": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
+                "sentiment": 0
+              },
+              {
+                "text": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
+                "sentiment": 0
+              },
+              {
+                "text": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab — But A SpaceX Merger Could Cost Investors, Analyst Warns",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Mark Cuban crashes Elon Musk's Bitcoin joke with a reality check",
+                "sentiment": -1
+              },
+              {
+                "text": "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+                "sentiment": -0.4
+              },
+              {
+                "text": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-04T06:52:05.272Z"
+      }
+    ]
+  }
+]
