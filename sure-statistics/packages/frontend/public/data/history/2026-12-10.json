@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-12-10T23:38:14.656Z",
+    "nextMarketOpenMadrid": "2026-12-11T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 36,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 649.34,
+            "previousClose": 651.17,
+            "changeRatio": -0.002810326028533144,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": -0.11999999999999998,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+                "sentiment": 0
+              },
+              {
+                "text": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
+                "sentiment": 0
+              },
+              {
+                "text": "Economic Fears Stoke Vicious Selloff–and No Sector Is Safe",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds “The Most Endangered”",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Wedbush Sees Major Upside in AppLovin Stock Despite Risks",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Meta Stocks Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Meta's Muse Ember 1.1 Matches OpenAI's GPT-6.1 Sol on the DualEntry Accounting AI Benchmark for 64 Cents a Run",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk sends a stark signal to Meta stock investors",
+                "sentiment": 0
+              },
+              {
+                "text": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Lab opens Mall of America experience",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta's Muse AI app gains momentum after EU expansion, Jefferies says",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Bank of America spots familiar danger in Big Tech spending",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt?",
+                "sentiment": -0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.624Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 16,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 249.89,
+            "previousClose": 257.55,
+            "changeRatio": -0.02974179770918278,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": -0.013333333333333338,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says",
+                "sentiment": 0.6
+              },
+              {
+                "text": "VALITIC™ Surpasses 5 Million Units Sold, Reaching More Than 2 Million Consumers",
+                "sentiment": 0
+              },
+              {
+                "text": "How the Fed just crushed the stock market",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow Jones Top Movers: All Decliners in Today's Session",
+                "sentiment": 0
+              },
+              {
+                "text": "Can Amazon afford to play hardball with New York City?",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+                "sentiment": -0.8
+              },
+              {
+                "text": "Shippers Are Screaming: Freight Capacity Crunch is Here",
+                "sentiment": 0
+              },
+              {
+                "text": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+                "sentiment": 0.2
+              },
+              {
+                "text": "From Gridlock to Growth: How AI Data Centers and Utilities Will Unlock Hidden Grid Capacity to Lower Bills in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
+                "sentiment": 0
+              },
+              {
+                "text": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Books 70 More Launches in Its Race With Starlink",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+                "sentiment": 0.2
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.633Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 15,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 341.43,
+            "previousClose": 352.27,
+            "changeRatio": -0.030771851136911957,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": -0.040000000000000015,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+                "sentiment": 0.2
+              },
+              {
+                "text": "How the Fed just crushed the stock market",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+                "sentiment": -0.8
+              },
+              {
+                "text": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: Qualcomm Could Become an AI Winner Without Winning the Data Center",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+                "sentiment": 0.6
+              },
+              {
+                "text": "$10,000 in Apple Stock vs. $10,000 in Alphabet: Which Could Be Worth More by 2030?",
+                "sentiment": 0
+              },
+              {
+                "text": "‘The Single Best Buy Here Is Apple,’ Dan Ives Says. He Calls It a $450 to $500 Stock. Here’s What That Would Mean for a 67-Year-Old With 500 Apple Shares",
+                "sentiment": 0
+              },
+              {
+                "text": "Software and Subscriptions Are “Already at $3 Billion,” Over 10% of EBIT, Says GM’s CFO. A Software Multiple Next?",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Crushed the Rest of the “Magnificent Seven” This Year. Could It Do the Same in 2027?",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.619Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 15,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 271.98,
+            "previousClose": 282.54,
+            "changeRatio": -0.037375238904225956,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": -0.08222222222222224,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
+                "sentiment": -0.33333333333333337
+              },
+              {
+                "text": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
+                "sentiment": 0
+              },
+              {
+                "text": "Commerce Enables BigCommerce Merchants to Integrate UCP Across Google Search, Including AI Mode and the Gemini App",
+                "sentiment": 0
+              },
+              {
+                "text": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
+                "sentiment": 0
+              },
+              {
+                "text": "How the Fed just crushed the stock market",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+                "sentiment": 0
+              },
+              {
+                "text": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds “The Most Endangered”",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Dow Jones Top Movers: All Decliners in Today's Session",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic CEO Lands TIME Honor as Wall Street Eyes Next Move",
+                "sentiment": 0
+              },
+              {
+                "text": "Jefferies’ Sheila Kahyaoglu Has a $210 Target on SpaceX. The Stock Is Down 14% Since Its June Debut, and Her Case Rests on the AI Buildout",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Is Alphabet (GOOGL) Fully Valued After Its MIT Quantum Deal And Gemini Push?",
+                "sentiment": 0
+              },
+              {
+                "text": "Coinbase Stocks Fall 4.23% as Bitcoin Slides Back Below $48,000",
+                "sentiment": -0.4
+              },
+              {
+                "text": "From Gridlock to Growth: How AI Data Centers and Utilities Will Unlock Hidden Grid Capacity to Lower Bills in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Books 70 More Launches in Its Race With Starlink",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
+                "sentiment": 0.2
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.630Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 15,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 441.6,
+            "previousClose": 457.89,
+            "changeRatio": -0.03557623009893198,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": -0.09333333333333332,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+                "sentiment": -0.4
+              },
+              {
+                "text": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+                "sentiment": 0.2
+              },
+              {
+                "text": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow Jones Top Movers: All Decliners in Today's Session",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+                "sentiment": -0.8
+              },
+              {
+                "text": "Billionaire Cliff Asness’ AQR Capital Management Reported a $337 Billion 13F Portfolio, Up Nearly 18% From the Prior Quarter",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Musk Says the Data Center Debt Crisis Is “Already Here.” That’s Bad News for CoreWeave and Nebius",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Microsoft Quadrupled Its Anthropic Stake—Now Its Own Cash Cow Is in the Crosshairs",
+                "sentiment": 0
+              },
+              {
+                "text": "Bank of America spots familiar danger in Big Tech spending",
+                "sentiment": 0
+              },
+              {
+                "text": "Mintlify Announces Enhanced Autopilot Product, Saving Customers Millions of Dollars Annually by Transforming Self-Updating Docs into Critical Business Infrastructure",
+                "sentiment": 0
+              },
+              {
+                "text": "Money Problems at Nvidia-Backed Nscale Throw a Wrench in Its IPO Plans",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+                "sentiment": -0.6
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.636Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 15,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 125.57,
+            "previousClose": 132.82,
+            "changeRatio": -0.05458515283842795,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": -0.11444444444444445,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Ciena Corporation Q4 2026 Earnings Call Summary",
+                "sentiment": 0
+              },
+              {
+                "text": "Duluth Holdings Inc. Q3 2026 Earnings Call Summary",
+                "sentiment": 0
+              },
+              {
+                "text": "Lee Enterprises, Incorporated Q4 2026 Earnings Call Summary",
+                "sentiment": 0
+              },
+              {
+                "text": "Update: Nvidia Sell-Off Drag Dow in Worst Index Day Since Early November",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Jabil poised to beat first-quarter estimates and raise 2027 outlook, UBS says",
+                "sentiment": 0.6
+              },
+              {
+                "text": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
+                "sentiment": -0.33333333333333337
+              },
+              {
+                "text": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+                "sentiment": -0.45
+              },
+              {
+                "text": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Hot Take: Jensen Huang Is “the Bernie Madoff of Chips,” per The Bulwark’s Jonathan Last",
+                "sentiment": 0
+              },
+              {
+                "text": "Broadcom (AVGO) Growth May Not Be Enough to Drive More Upside in 2027",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Nvidia's Huang Voices Regret for 'Poor Judgment' on Security",
+                "sentiment": 0
+              },
+              {
+                "text": "Marvell Sinks 6% on Nvidia’s Neocloud Warning; CEO Says Demand Isn’t Slowing",
+                "sentiment": -0.33333333333333337
+              },
+              {
+                "text": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
+                "sentiment": -0.6
+              },
+              {
+                "text": "US Equity Markets End Lower After Higher Inflation Data",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.656Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 38,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 347.87,
+            "previousClose": 349.02,
+            "changeRatio": -0.0032949401180447464,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 703.5,
+            "previousClose": 724.75,
+            "changeRatio": -0.029320455329423938,
+            "source": "finnhub",
+            "asOf": "2026-12-10T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": 0.08,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
+                "sentiment": 0
+              },
+              {
+                "text": "How the Fed just crushed the stock market",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk Says Tesla Is Building Optimus “in Our Image.” To the Robots, “We Are the Gods”",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Take Both Houses",
+                "sentiment": 0
+              },
+              {
+                "text": "Rivian Takes Aim at Tesla With Self-Driving Push",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla’s Robotaxi Says Miami “Cybercab Rides Start” Dec. 10. Its First Cybercab City Outside Texas Should Worry Uber",
+                "sentiment": 0
+              },
+              {
+                "text": "Egan-Jones Examines Modernization of the Credit Rating Industry",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology – MATW Stock Jumps 20%",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Tesla buys 1,345 acres in Fort Bend County for proposed solar factory",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk’s 2021 $11 Billion Tax Bill Was More Than 15 States Collected. Being Rich Had Little to Do With It",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla’s FSD Has a “Good Chance” at EU Approval Within Days, Says Germany’s Transport Minister. Time to Buy?",
+                "sentiment": 0.6
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-10T23:38:14.621Z"
+      }
+    ]
+  }
+]
