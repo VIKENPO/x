@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-12-15T02:57:07.011Z",
+    "nextMarketOpenMadrid": "2026-12-15T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 24,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 659.14,
+            "previousClose": 687.34,
+            "changeRatio": -0.041027730089911896,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": 0.13333333333333333,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+                "sentiment": 0
+              },
+              {
+                "text": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta's $1M Investment the First of $120M Commitment to the Power To Care, Supporting Entergy Louisiana Customers in Need",
+                "sentiment": 0
+              },
+              {
+                "text": "Update: Meta Platforms Must Keep WhatsApp Open to Rival AI Agents Pending UK Investigation, CMA Says",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Oracle stock climbs as Q2 earnings and revenue top estimates",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle Smashes Earnings, Bleeds Cash",
+                "sentiment": 0
+              },
+              {
+                "text": "Update: US Equity Indexes Drop as Hacking, Outages Hit Big Tech",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Adlyse Expands Paid Media Automation With Agentic AI for Cross-Channel Advertising",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
+                "sentiment": 0.8
+              },
+              {
+                "text": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "94% of AI assistant funding is in startups Big Tech could copy today",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Meta’s AI rivals get access to WhatsApp",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.977Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 49,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 253.28,
+            "previousClose": 252.39,
+            "changeRatio": 0.003526288680217183,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": 0.04000000000000001,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+                "sentiment": 0
+              },
+              {
+                "text": "Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule",
+                "sentiment": 0
+              },
+              {
+                "text": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Electrovaya Inc (ELVA) Q4 2026 Earnings Call Highlights: Record $70. ...",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
+                "sentiment": 0.2
+              },
+              {
+                "text": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "What ARK Sees In X-Energy, Nuclear Reactor Startup With An Amazon Deal",
+                "sentiment": 0
+              },
+              {
+                "text": "Rigetti Computing vs. SoundHound AI: Here's the Stock I'd Buy Today",
+                "sentiment": 0
+              },
+              {
+                "text": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+                "sentiment": 0
+              },
+              {
+                "text": "SOCAL AMAZON WORKERS WALK OUT, ANNOUNCE TEAMSTERS UNION DRIVE AT REDLANDS WAREHOUSE",
+                "sentiment": 0
+              },
+              {
+                "text": "Why 2027 Belongs to Overlooked Consumer Stocks—and Not AI",
+                "sentiment": 0
+              },
+              {
+                "text": "How Much Of Amazon's Profit Is Really Anthropic?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Nvidia (NVDA) Leads Tech Push Against Proposed US Rules For Open Weight AI",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.976Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 31,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 332.67,
+            "previousClose": 338.65,
+            "changeRatio": -0.01765834932821486,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": -0.06666666666666667,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+                "sentiment": 0
+              },
+              {
+                "text": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Sector Update: Tech Stocks Fall Late Afternoon",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Signs Deal With German Offshore Wind Power Firm Windkraft",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Is Vulnerable. The Case for Another 25% Downside.",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple’s Health App Just Got ‘Longevity’ Update: What to Know",
+                "sentiment": 0
+              },
+              {
+                "text": "Market Chatter: Apple watch import ban case turned down by US Supreme Court, Reuters Reports",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Billionaire Charles Schwab’s Schwab Investment Management Reported a $774 Billion 13F Portfolio, Up 3.1%, Led by Nvidia, Apple and Microsoft",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",
+                "sentiment": 0
+              },
+              {
+                "text": "Wall Street Lays Out Case For Late December Rebound. Don’t Buy it.",
+                "sentiment": 0
+              },
+              {
+                "text": "Don’t Own Nvidia? Your Retirement Account Might",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Rises 25% in a Year: Buy, Sell or Hold the AAPL Stock?",
+                "sentiment": 0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.979Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 42,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 266.59,
+            "previousClose": 268.85,
+            "changeRatio": -0.008406174446717677,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": 0.2,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "5 Best Blue Chip Stocks to Buy for Next 5 Years",
+                "sentiment": 0
+              },
+              {
+                "text": "Market Chatter: Nscale Explored Reverse Merger With Ionic Digital for Stock Listing, Cash; Talks Ended Without Deal",
+                "sentiment": 0
+              },
+              {
+                "text": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?",
+                "sentiment": 0
+              },
+              {
+                "text": "'Everything has a trade-off ': Quiet data centers may come at a cost to communities",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle Second-Quarter Results Top Estimates as Cloud Infrastructure Sales Surge",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Billionaires Laura and John Arnold’s Foundation Reported a $345 Million 13F Portfolio, Up 4.5%, With Just 5 Positions and Alphabet as Its Biggest Stock",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Oracle stock climbs as Q2 earnings and revenue top estimates",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle Smashes Earnings, Bleeds Cash",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle revenue tops $22B as cloud results beat Q2 estimates",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Adlyse Expands Paid Media Automation With Agentic AI for Cross-Channel Advertising",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle beats quarterly forecasts as cloud infrastructure revenue surges",
+                "sentiment": 0.8
+              },
+              {
+                "text": "JPMorgan Picks Its ‘Top 3 Magnificent Seven Stocks’ to Buy for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Cloudflare Will Continue To Win For Investors",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:07.011Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 23,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 428.19,
+            "previousClose": 439.91,
+            "changeRatio": -0.02664181309813377,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": -0.16,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "5 Best Quantum Computing and Post-Quantum Cybersecurity Stocks to Buy for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "$500,000 Put Into QYLD in 2014 Has Paid Out $583,357 in Monthly Checks. The Shares Have Lost a Third of Their Value",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+                "sentiment": 0
+              },
+              {
+                "text": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
+                "sentiment": 0
+              },
+              {
+                "text": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+                "sentiment": 0
+              },
+              {
+                "text": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Update: US Equity Indexes Drop as Hacking, Outages Hit Big Tech",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Adlyse Expands Paid Media Automation With Agentic AI for Cross-Channel Advertising",
+                "sentiment": 0
+              },
+              {
+                "text": "Hackers breach Etherscan servers using Microsoft flaws",
+                "sentiment": 0
+              },
+              {
+                "text": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
+                "sentiment": 0
+              },
+              {
+                "text": "US Equity Markets End Lower Amid Broad Declines",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
+                "sentiment": 0
+              },
+              {
+                "text": "Advanced Micro Devices (AMD) Pushes Brain Interface Hardware And Joins AI Rules Fight",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow's Rebound Fails as JPMorgan, Goldman Sachs Slump: Stock Market Today",
+                "sentiment": -0.6
+              },
+              {
+                "text": "ServiceNow Stock (NOW) Could Benefit from the AI Threat Wall Street Fears",
+                "sentiment": -0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.984Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 22,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 123.62,
+            "previousClose": 127.53,
+            "changeRatio": -0.030659452677801274,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": -0.02666666666666668,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How the S&P 500 Will Perform in This Scenario.",
+                "sentiment": 0
+              },
+              {
+                "text": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?",
+                "sentiment": -0.2
+              },
+              {
+                "text": "‘That Stock Could Go Down Considerably,’ Suze Orman Just Warned if Nvidia Breaks This Price. An S&P 500 Index Fund Has Fallen on Every One of the Stock’s 7 Worst Days Since October",
+                "sentiment": -0.4
+              },
+              {
+                "text": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027?",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Trades at Just 12 Times Its Run Rate Earnings. Here's What the Market Is Afraid Of.",
+                "sentiment": 0
+              },
+              {
+                "text": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Where Will XRP Be in 5 Years?",
+                "sentiment": 0
+              },
+              {
+                "text": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year.",
+                "sentiment": 0
+              },
+              {
+                "text": "Tapper questions CEO on his company’s pending sale to Nvidia",
+                "sentiment": 0
+              },
+              {
+                "text": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Uzbekistan lines up $33bn of US deals on G20 debut in Miami",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Buried in Jensen Huang's Testimony: Nvidia Plans to Stop Selling Its Newest AI Systems to Some Customers",
+                "sentiment": 0
+              },
+              {
+                "text": "AI cloud firm Nscale weighed Ionic Digital merger before talks collapsed - Reuters",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.983Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 71,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 362.57,
+            "previousClose": 349.17,
+            "changeRatio": 0.03837672194060193,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 697.43,
+            "previousClose": 705.29,
+            "changeRatio": -0.011144351968693749,
+            "source": "finnhub",
+            "asOf": "2026-12-14T21:00:00.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": 0.07999999999999999,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Michael Burry Says US Firms ‘Very Much In Bed’ With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own?",
+                "sentiment": 0
+              },
+              {
+                "text": "S&P 500 Top Movers for December 14, 2026: Datadog, Incyte Gain; Bristol-Myers, Take-Two Fall",
+                "sentiment": 0
+              },
+              {
+                "text": "‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars",
+                "sentiment": 0
+              },
+              {
+                "text": "Most-Active S&P 500 Stocks in Today's US Session",
+                "sentiment": 0
+              },
+              {
+                "text": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Market Chatter: Musk, Altman, Pichai to Attend Trump Dinner on Sidelines of G20",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla Hikes Price On Model Y L Months After Launch: Higher-End Vehicle Now Priced Near $64,000",
+                "sentiment": 0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-15T02:57:06.972Z"
+      }
+    ]
+  }
+]
