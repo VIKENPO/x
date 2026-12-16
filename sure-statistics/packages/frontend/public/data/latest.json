@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-16T02:42:05.578Z",
-  "nextMarketOpenMadrid": "2026-12-16T14:30:00.000Z",
+  "generatedAt": "2026-12-16T17:39:27.938Z",
+  "nextMarketOpenMadrid": "2026-12-17T14:30:00.000Z",
   "scores": [
     {
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
-      "bullishProbability": 44,
+      "bullishProbability": 64,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "META",
-          "price": 657.72,
-          "previousClose": 659.14,
-          "changeRatio": -0.0021543222987528586,
+          "price": 666.74,
+          "previousClose": 657.72,
+          "changeRatio": 0.013714042449674606,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:15.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "META",
-          "averageSentiment": 0.03333333333333333,
+          "averageSentiment": 0.060000000000000005,
           "sampleSize": 15,
           "items": [
             {
-              "text": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
+              "text": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
               "sentiment": 0
             },
             {
-              "text": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
+              "text": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement",
               "sentiment": 0
             },
             {
-              "text": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-              "sentiment": 0.5
-            },
-            {
-              "text": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+              "text": "Meta Introduces Scroll Break Reminders, Algorithm Controls in US for Teens Using Instagram, Facebook",
               "sentiment": 0
             },
             {
-              "text": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
-              "sentiment": 0
-            },
-            {
-              "text": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-              "sentiment": 0
-            },
-            {
-              "text": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
-              "sentiment": 0
-            },
-            {
-              "text": "Sector Update: Consumer Stocks Decline Late Afternoon",
-              "sentiment": -0.4
-            },
-            {
-              "text": "CoreWeave Slips 3% on a Cheaper $4.3 Billion Loan: Lenders Trust It More Than Shareholders Do",
-              "sentiment": 0
-            },
-            {
-              "text": "Chamath: AI Builders That Aren’t Meta or Google Will “Pay Massively” for Buildout Funding. So Where Does That Leave Oracle?",
-              "sentiment": 0
-            },
-            {
-              "text": "Meta’s Muse AI Agent Is Gaining Traction—Why Europe Could Be Where It Pays Off",
+              "text": "Meta Platforms (META) Rallied on Strong Execution and Growing AI Capabilities",
               "sentiment": 0.4
             },
             {
-              "text": "OpenAI goes big on voice-controlled AI with Skydive app",
+              "text": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+              "sentiment": -0.5
+            },
+            {
+              "text": "Hedge Fund Short Participation in Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights",
               "sentiment": 0
             },
             {
-              "text": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive.",
+              "text": "AI Agent Calls to Businesses Jump 158% as Bots Shop for Consumers, Invoca Finds",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
+              "sentiment": 0.5
+            },
+            {
+              "text": "‘The SaaS Apocalypse Was Real’: Joseph Carlson Dumps Salesforce, Intuit, Buys $186,000 Worth Of Meta",
               "sentiment": 0
             },
             {
-              "text": "Meta’s Faustian Bargain Is Getting Expensive",
+              "text": "Buy Oracle Under $110: After a 9% Surge, a $638B Backlog Says the 50% Crash Is Over",
+              "sentiment": -0.1
+            },
+            {
+              "text": "Meta’s Advertising Business Could Deliver a Bigger Surprise Than Its AI Spending",
               "sentiment": 0
             },
             {
-              "text": "Wells Fargo sends clear message to SpaceX stock investors",
+              "text": "Anthropic stock climbs even as states sue to halt advanced AI development",
+              "sentiment": 0
+            },
+            {
+              "text": "Anthropic stock climbs 4% even as states sue to halt advanced AI development",
+              "sentiment": 0
+            },
+            {
+              "text": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+              "sentiment": 0
+            },
+            {
+              "text": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
               "sentiment": 0
             }
           ]
@@ -100,294 +100,294 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-16T02:42:05.567Z"
+      "computedAt": "2026-12-16T17:39:27.788Z"
     },
     {
       "symbol": "AMZN",
       "name": "Amazon.com, Inc.",
-      "bullishProbability": 39,
+      "bullishProbability": 47,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "AMZN",
-          "price": 250.87,
-          "previousClose": 253.28,
-          "changeRatio": -0.009515161086544523,
+          "price": 248.68,
+          "previousClose": 250.87,
+          "changeRatio": -0.00872962091920117,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "AMZN",
-          "averageSentiment": 0.06666666666666667,
-          "sampleSize": 15,
-          "items": [
-            {
-              "text": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
-              "sentiment": 0
-            },
-            {
-              "text": "TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
-              "sentiment": 0.6
-            },
-            {
-              "text": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
-              "sentiment": 0
-            },
-            {
-              "text": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-              "sentiment": 0
-            },
-            {
-              "text": "Cipher Digital Is the Real Winner in Nvidia’s 364-Day Deal With Amazon",
-              "sentiment": 0
-            },
-            {
-              "text": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
-              "sentiment": 0.6
-            },
-            {
-              "text": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
-              "sentiment": -0.2
-            },
-            {
-              "text": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
-              "sentiment": 0
-            },
-            {
-              "text": "What Will the AI Trade Look Like in 2027? Oracle Offers Clues",
-              "sentiment": 0
-            },
-            {
-              "text": "Top Research Reports for Amazon, Morgan Stanley & Applied Materials",
-              "sentiment": 0
-            },
-            {
-              "text": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
-              "sentiment": 0
-            },
-            {
-              "text": "Prediction: Amazon Stock Will Be Worth This Much by the End of 2027",
-              "sentiment": 0
-            },
-            {
-              "text": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-              "sentiment": 0
-            },
-            {
-              "text": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
-              "sentiment": 0
-            },
-            {
-              "text": "JPMorgan Loves Meta Stock for 2027. Muse Could Make It Even More Attractive.",
-              "sentiment": 0
-            }
-          ]
-        },
-        "reddit": {
-          "source": "reddit",
-          "symbol": "AMZN",
-          "averageSentiment": 0,
-          "sampleSize": 0,
-          "items": []
-        }
-      },
-      "computedAt": "2026-12-16T02:42:05.569Z"
-    },
-    {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "bullishProbability": 33,
-      "confidence": 85,
-      "breakdown": {
-        "quote": {
-          "symbol": "AAPL",
-          "price": 327.68,
-          "previousClose": 332.67,
-          "changeRatio": -0.014999849700904826,
-          "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
-        },
-        "marketProxy": {
-          "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
-          "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
-        },
-        "news": {
-          "source": "news",
-          "symbol": "AAPL",
-          "averageSentiment": -0.02666666666666667,
-          "sampleSize": 15,
-          "items": [
-            {
-              "text": "Apple CEO John Ternus meets Kevin Sinfield, the man pushing his products to their extremes",
-              "sentiment": 0
-            },
-            {
-              "text": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
-              "sentiment": 0
-            },
-            {
-              "text": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
-              "sentiment": 0
-            },
-            {
-              "text": "Nvidia stock hits lowest level since May 2025",
-              "sentiment": 0
-            },
-            {
-              "text": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-              "sentiment": 0
-            },
-            {
-              "text": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-              "sentiment": 0
-            },
-            {
-              "text": "OpenAI's Skydive wows users: Watch the YF demo",
-              "sentiment": 0
-            },
-            {
-              "text": "How major US stock indexes fared Tuesday 12/15/2026",
-              "sentiment": 0
-            },
-            {
-              "text": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
-              "sentiment": 0
-            },
-            {
-              "text": "iPhone owners have until 21 December to claim share of $250m Siri settlement",
-              "sentiment": 0
-            },
-            {
-              "text": "Intraday Selling",
-              "sentiment": 0
-            },
-            {
-              "text": "Meta’s Faustian Bargain Is Getting Expensive",
-              "sentiment": 0
-            },
-            {
-              "text": "Apple Stocks Move Lower While First Houston-Built Mac Minis Ship",
-              "sentiment": -0.4
-            },
-            {
-              "text": "He was broke and made $10k/month with TikTok slideshows and a VA 🤯",
-              "sentiment": 0
-            },
-            {
-              "text": "What Is Apple (AAPL) Planning With Six IPhones, Smart Glasses And Houston Assembly?",
-              "sentiment": 0
-            }
-          ]
-        },
-        "reddit": {
-          "source": "reddit",
-          "symbol": "AAPL",
-          "averageSentiment": 0,
-          "sampleSize": 0,
-          "items": []
-        }
-      },
-      "computedAt": "2026-12-16T02:42:05.576Z"
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "bullishProbability": 35,
-      "confidence": 85,
-      "breakdown": {
-        "quote": {
-          "symbol": "GOOGL",
-          "price": 262.57,
-          "previousClose": 266.59,
-          "changeRatio": -0.015079335308901242,
-          "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
-        },
-        "marketProxy": {
-          "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
-          "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
-        },
-        "news": {
-          "source": "news",
-          "symbol": "GOOGL",
           "averageSentiment": 0.12666666666666665,
           "sampleSize": 15,
           "items": [
             {
-              "text": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
-              "sentiment": 0.8
-            },
-            {
-              "text": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+              "text": "Why software isn't going away as AI agents take over",
               "sentiment": 0
             },
             {
-              "text": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+              "text": "Amazon To Discontinue An Automated Bidding Feature",
               "sentiment": 0
             },
             {
-              "text": "Kitchen Remodeler in Austin, Together Design & Build, Achieves a Five-Star Google Rating, Reinforcing Its Reputation Among Austin Homeowners",
-              "sentiment": 0
-            },
-            {
-              "text": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
-              "sentiment": 0
-            },
-            {
-              "text": "Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?",
-              "sentiment": 0
-            },
-            {
-              "text": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
+              "text": "Marvell Rises 5% as Chip Stocks Rally on Report of Trump’s Willingness to Export More Chips to China",
               "sentiment": 0.5
             },
             {
-              "text": "Beyond Record IPOs: IFR’s US Editor Stephen Lacey, Live at NYSE",
+              "text": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal",
+              "sentiment": 0
+            },
+            {
+              "text": "Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro",
+              "sentiment": 0
+            },
+            {
+              "text": "NYC Delivery Protection Act poised to license, regulate Amazon delivery drivers",
+              "sentiment": 0
+            },
+            {
+              "text": "Nvidia Stock Gave Back Its 31% Huang Jump. It Now Waits 64 Days To Get Paid",
               "sentiment": 0.6
             },
             {
-              "text": "OpenAI impresses with release of \"SkyDive\", AI build-out spending not over for Oracle",
+              "text": "How Has Amazon Stock's Story Changed?",
               "sentiment": 0
             },
             {
-              "text": "Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage",
+              "text": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
               "sentiment": 0
             },
             {
-              "text": "Nvidia stock hits lowest level since May 2025",
+              "text": "AdFury Partners With Duncan & Stone Paper Co., Leading the Brand Into Agentic Ad Creative and Media Optimization Across Channels",
               "sentiment": 0
             },
             {
-              "text": "Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'",
+              "text": "Amazon's Alexa for Shopping Sells with the Spec Sheet, ReFiBuy Study of 10M Responses Finds",
               "sentiment": 0
             },
             {
-              "text": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
+              "text": "Netflix, Amazon and Disney Face Tougher UK Streaming Rules",
               "sentiment": 0
             },
             {
-              "text": "OpenAI's Skydive wows users: Watch the YF demo",
+              "text": "Cerebras Wins a Positive Call After Three Hyperscaler Deals",
+              "sentiment": 0.4
+            },
+            {
+              "text": "Amazon Books 28 Firm Launches on Relativity’s Rocket. Rocket Lab’s Neutron Has 16 in All",
               "sentiment": 0
             },
             {
-              "text": "AI Phase 2: Why the Smart Money Is Moving From Chipmakers to These 5 AI Adopters in 2027",
+              "text": "STMicroelectronics Wins Multibillion-Dollar Amazon AI Chip Deal",
+              "sentiment": 0.4
+            }
+          ]
+        },
+        "reddit": {
+          "source": "reddit",
+          "symbol": "AMZN",
+          "averageSentiment": 0,
+          "sampleSize": 0,
+          "items": []
+        }
+      },
+      "computedAt": "2026-12-16T17:39:27.792Z"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "bullishProbability": 49,
+      "confidence": 85,
+      "breakdown": {
+        "quote": {
+          "symbol": "AAPL",
+          "price": 325.01,
+          "previousClose": 327.68,
+          "changeRatio": -0.008148193359375049,
+          "source": "finnhub",
+          "asOf": "2026-12-16T17:39:15.000Z"
+        },
+        "marketProxy": {
+          "symbol": "SPY",
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
+          "source": "finnhub",
+          "asOf": "2026-12-16T17:39:17.000Z"
+        },
+        "news": {
+          "source": "news",
+          "symbol": "AAPL",
+          "averageSentiment": 0.26666666666666666,
+          "sampleSize": 15,
+          "items": [
+            {
+              "text": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+              "sentiment": 0
+            },
+            {
+              "text": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
+              "sentiment": 0.8
+            },
+            {
+              "text": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Micon, Apple, Enter $8.5B Memory Product Partnership",
+              "sentiment": 0.4
+            },
+            {
+              "text": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+              "sentiment": 0
+            },
+            {
+              "text": "TSMC to build $22.6 billion chip-making campus in Texas",
+              "sentiment": 0
+            },
+            {
+              "text": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
+              "sentiment": 0
+            },
+            {
+              "text": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
+              "sentiment": 0
+            },
+            {
+              "text": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+              "sentiment": 0.2
+            },
+            {
+              "text": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
+              "sentiment": 0
+            },
+            {
+              "text": "Micron shares climb as Apple signs on for U.S.-made modem memory",
+              "sentiment": 0
+            },
+            {
+              "text": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
+              "sentiment": 0.8
+            },
+            {
+              "text": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+              "sentiment": 0
+            },
+            {
+              "text": "Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren’t Just for AI.",
+              "sentiment": 0.6
+            }
+          ]
+        },
+        "reddit": {
+          "source": "reddit",
+          "symbol": "AAPL",
+          "averageSentiment": 0,
+          "sampleSize": 0,
+          "items": []
+        }
+      },
+      "computedAt": "2026-12-16T17:39:27.927Z"
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "bullishProbability": 54,
+      "confidence": 85,
+      "breakdown": {
+        "quote": {
+          "symbol": "GOOGL",
+          "price": 262.79,
+          "previousClose": 262.57,
+          "changeRatio": 0.0008378718056138451,
+          "source": "finnhub",
+          "asOf": "2026-12-16T17:39:17.000Z"
+        },
+        "marketProxy": {
+          "symbol": "SPY",
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
+          "source": "finnhub",
+          "asOf": "2026-12-16T17:39:17.000Z"
+        },
+        "news": {
+          "source": "news",
+          "symbol": "GOOGL",
+          "averageSentiment": 0.10666666666666667,
+          "sampleSize": 15,
+          "items": [
+            {
+              "text": "Staten Island Public Adjuster Republic Claims Associates Offers Free Thanksgiving Storm Flood Claim Evaluations as Federal Flood Insurance Is Extended Through March 2027",
+              "sentiment": 0
+            },
+            {
+              "text": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Semantic Knowledge Graphing: Capture the $4.1 Billion Global Market by 2032 - Track AWS, Google, Microsoft, Neo4j, and IBM",
+              "sentiment": 0
+            },
+            {
+              "text": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+              "sentiment": 0
+            },
+            {
+              "text": "Blue Delta Capital Partners backs the former 1901 Group team to recapitalize Premier Cloud and build an AI Factory for the Middle Market",
+              "sentiment": 0
+            },
+            {
+              "text": "Speech-to-text API - Global Strategic Business Report 2026: Capitalize on 20.4% CAGR as AWS, Google, Microsoft and Deepgram Drive the Market from $2.1B to $7.8B by 2032",
+              "sentiment": 0
+            },
+            {
+              "text": "Natural Language Processing for Customer Services Market Outlook, 2032 | AWS, Google, IBM, Microsoft, Genesys and Zendesk Dominate",
+              "sentiment": 0
+            },
+            {
+              "text": "Can Alphabet Topple Apple's $5 Trillion Market Value by 2030?",
+              "sentiment": 0
+            },
+            {
+              "text": "Global AI Training Dataset in Healthcare Market to Reach $2.1 Billion by 2032 | AWS, Google, Microsoft, Appen and Scale AI Reshape the Industry",
+              "sentiment": 0
+            },
+            {
+              "text": "Anthropic Rises 2% on “Fable Next” Rumors: “The Flame of AI Optimism Is Still Burning”",
+              "sentiment": 0.4
+            },
+            {
+              "text": "Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns",
+              "sentiment": -0.5
+            },
+            {
+              "text": "Ellaworx AI Introduces Ellanet - Secure, Private Network For AI Agents Using Post Quantum Cryptography.",
+              "sentiment": 0
+            },
+            {
+              "text": "AI Agent Calls to Businesses Jump 158% as Bots Shop for Consumers, Invoca Finds",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
+              "sentiment": 0.5
+            },
+            {
+              "text": "Google Strengthens European Cloud Presence With German Deal",
               "sentiment": 0
             }
           ]
@@ -400,94 +400,94 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-16T02:42:05.577Z"
+      "computedAt": "2026-12-16T17:39:27.805Z"
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "bullishProbability": 35,
+      "bullishProbability": 57,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "MSFT",
-          "price": 422.28,
-          "previousClose": 428.19,
-          "changeRatio": -0.013802284032789242,
+          "price": 424.15,
+          "previousClose": 422.28,
+          "changeRatio": 0.004428341384863135,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "MSFT",
-          "averageSentiment": 0.011111111111111117,
+          "averageSentiment": 0.09333333333333332,
           "sampleSize": 15,
           "items": [
             {
-              "text": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+              "text": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
               "sentiment": 0
             },
             {
-              "text": "3 AI Stocks With Revenue Growth Up To 35%",
-              "sentiment": 0.3
+              "text": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+              "sentiment": 0.6
             },
             {
-              "text": "World Brand Lab Releases '2026 World's 500 Most Influential Brands'",
+              "text": "Semantic Knowledge Graphing: Capture the $4.1 Billion Global Market by 2032 - Track AWS, Google, Microsoft, Neo4j, and IBM",
               "sentiment": 0
             },
             {
-              "text": "AI’s Productivity Gain Is “Basically None” After a 1,000x Spending Jump, per Gary Marcus. Microsoft Has to Prove Him Wrong",
-              "sentiment": 0.5
-            },
-            {
-              "text": "24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone",
-              "sentiment": -0.7
-            },
-            {
-              "text": "This startup's AI agent prompts the user instead of waiting",
+              "text": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
               "sentiment": 0
             },
             {
-              "text": "Stock Market Today, Dec. 15: Oracle Jumps on Strong Fiscal Q2 Results and Raised Guidance",
-              "sentiment": 0.4666666666666667
-            },
-            {
-              "text": "Nvidia stock hits lowest level since May 2025",
+              "text": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
               "sentiment": 0
             },
             {
-              "text": "Microsoft Issued An Emergency Fix After NASA Cyberattack. Its Shares Still Extend Losses.",
-              "sentiment": -0.4
-            },
-            {
-              "text": "Microsoft (MSFT) Stock Moves -1.30%: What You Should Know",
+              "text": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
               "sentiment": 0
             },
             {
-              "text": "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
+              "text": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+              "sentiment": 0.2
+            },
+            {
+              "text": "Speech-to-text API - Global Strategic Business Report 2026: Capitalize on 20.4% CAGR as AWS, Google, Microsoft and Deepgram Drive the Market from $2.1B to $7.8B by 2032",
               "sentiment": 0
             },
             {
-              "text": "How major US stock indexes fared Tuesday 12/15/2026",
+              "text": "Natural Language Processing for Customer Services Market Outlook, 2032 | AWS, Google, IBM, Microsoft, Genesys and Zendesk Dominate",
               "sentiment": 0
             },
             {
-              "text": "Microsoft Copilot hits 80M weekly users, more than doubling YoY",
+              "text": "Healthcare Agentic AI - Global Strategic Business Report 2026-2032 | Microsoft, NVIDIA, GE HealthCare and Hippocratic AI Dominate",
               "sentiment": 0
             },
             {
-              "text": "Franklin Templeton Grew Its 13F Portfolio 2.5% to $474 Billion, With Microsoft, Apple and Nvidia on Top",
+              "text": "Global AI Training Dataset in Healthcare Market to Reach $2.1 Billion by 2032 | AWS, Google, Microsoft, Appen and Scale AI Reshape the Industry",
               "sentiment": 0
             },
             {
-              "text": "Strategy’s (MSTR) Bitcoin Flywheel Could Start Working Against Shareholders",
+              "text": "IT Operations and Services Management Market Forecast to Grow from $41.29 Billion (2026) to $55.22 Billion by 2030, Profiling ServiceNow, Microsoft, IBM & 17 Other Key Players",
+              "sentiment": 0
+            },
+            {
+              "text": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Docusign vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+              "sentiment": 0
+            },
+            {
+              "text": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030?",
               "sentiment": 0
             }
           ]
@@ -500,95 +500,95 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-16T02:42:05.574Z"
+      "computedAt": "2026-12-16T17:39:27.938Z"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "bullishProbability": 21,
+      "bullishProbability": 59,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "NVDA",
-          "price": 119.22,
-          "previousClose": 123.62,
-          "changeRatio": -0.0355929461252225,
+          "price": 119.97,
+          "previousClose": 119.22,
+          "changeRatio": 0.006290890790135883,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "NVDA",
-          "averageSentiment": -0.05333333333333333,
+          "averageSentiment": 0.15333333333333335,
           "sampleSize": 15,
           "items": [
             {
-              "text": "U.S. stock futures fall as rate hike fears, tech losses batter Wall St",
-              "sentiment": -0.4
-            },
-            {
-              "text": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+              "text": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
               "sentiment": 0
             },
             {
-              "text": "Market Chatter: US Exports of Computer Equipment to Malaysia Surge Amid AI Boom",
-              "sentiment": 0.8
-            },
-            {
-              "text": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+              "text": "Did Oracle Just Save the AI Trade?",
               "sentiment": 0
             },
             {
-              "text": "Anthony Pompliano Says Government’s Free Money Is Making College, Food, Housing Expensive",
+              "text": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Barron’s just gave up on Nvidia. Is this the ultimate contrarian buy signal?",
+              "sentiment": 0.2
+            },
+            {
+              "text": "BC-Most Active Stocks",
               "sentiment": 0
             },
             {
-              "text": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+              "text": "Could the next stage of the AI boom see new leadership step up to the plate?",
+              "sentiment": 0.2
+            },
+            {
+              "text": "Off-peak power: British firm trains giant AI model on off peak GPU capacity",
               "sentiment": 0
             },
             {
-              "text": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+              "text": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
               "sentiment": 0
             },
             {
-              "text": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
+              "text": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
               "sentiment": 0
             },
             {
-              "text": "Nvidia investors may be mistaking a warning for an opportunity",
-              "sentiment": -0.6
-            },
-            {
-              "text": "Brazil, Canada and Mexico Are Starting Their Own Trade Club",
+              "text": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
               "sentiment": 0
             },
             {
-              "text": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
+              "text": "Checking the pulse of semiconductor ETF performances",
               "sentiment": 0
             },
             {
-              "text": "The Buffett Indicator Is Near Its Highest Level in History. Does That Mean a Stock Market Crash Is Coming in 2027?",
-              "sentiment": -1
+              "text": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+              "sentiment": 0.2
             },
             {
-              "text": "Vanguard Split 5 of Its ETFs in April. Will Its S&P 500 Fund Be Next?",
-              "sentiment": 0
-            },
-            {
-              "text": "Nvidia Suspends China Shipments of Four Chips Still Cleared for Export",
-              "sentiment": 0
-            },
-            {
-              "text": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+              "text": "DOW wipes out gains for 2026, Huang admits to more affairs, Barron's pulls stock pick of Nvidia",
               "sentiment": 0.4
+            },
+            {
+              "text": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
+              "sentiment": 0.1
             }
           ]
         },
@@ -600,94 +600,94 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-16T02:42:05.572Z"
+      "computedAt": "2026-12-16T17:39:27.804Z"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "bullishProbability": 53,
+      "bullishProbability": 43,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "TSLA",
-          "price": 366.18,
-          "previousClose": 362.57,
-          "changeRatio": 0.009956698016934698,
+          "price": 361.5,
+          "previousClose": 366.18,
+          "changeRatio": -0.012780599705063102,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:14.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 688.57,
-          "previousClose": 697.43,
-          "changeRatio": -0.012703783892290123,
+          "price": 692.76,
+          "previousClose": 688.57,
+          "changeRatio": 0.006085074865300464,
           "source": "finnhub",
-          "asOf": "2026-12-15T21:00:00.000Z"
+          "asOf": "2026-12-16T17:39:17.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "TSLA",
-          "averageSentiment": -0.020000000000000014,
+          "averageSentiment": 0.09333333333333332,
           "sampleSize": 15,
           "items": [
             {
-              "text": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+              "text": "Will Bill Ford Come Back As Ford CEO?",
               "sentiment": 0
             },
             {
-              "text": "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier",
-              "sentiment": -0.4
-            },
-            {
-              "text": "Tesla (TSLA) Gains As Market Dips: What You Should Know",
-              "sentiment": 0.4
-            },
-            {
-              "text": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
+              "text": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
               "sentiment": 0
             },
             {
-              "text": "Carl Icahn Is His Own Company’s Worst Enemy in Moody’s Downgrade",
-              "sentiment": -0.8
-            },
-            {
-              "text": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-              "sentiment": 0
-            },
-            {
-              "text": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk’s Worst Fear With ‘True Talent Is Treasure’",
-              "sentiment": -0.4
-            },
-            {
-              "text": "Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight",
+              "text": "Musk Says FSD Is “Probably Approved in the UK” by Early March. Tesla’s Software Revenue Could Get a New Market",
               "sentiment": 0.6
             },
             {
-              "text": "General Motors Promotes Sterling Anderson to President",
+              "text": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+              "sentiment": 0.6
+            },
+            {
+              "text": "Elon Musk says Charlie Munger listed ‘all the ways Tesla would fail,’ and he agreed with one grim warning",
+              "sentiment": -0.6
+            },
+            {
+              "text": "It Won’t Matter Who Runs GM",
               "sentiment": 0
             },
             {
-              "text": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
-              "sentiment": 0.5
-            },
-            {
-              "text": "Most Active S&P 500 Stocks on Dec. 15, 2026: NVIDIA, Oracle and Sandisk Lead",
+              "text": "The House Voted to Keep Chinese Automakers Out “Until at Least 2042.” That’s Great News for Tesla and GM",
               "sentiment": 0
             },
             {
-              "text": "Coinbase Rolls Out Dozens of Stock Perps for US Traders",
+              "text": "$10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth More by 2030?",
               "sentiment": 0
             },
             {
-              "text": "Michael Burry doubles down on BYD as Tesla faces new questions",
-              "sentiment": -0.2
-            },
-            {
-              "text": "Uber Technologies Shows Unusual Put Options Activity - Is UBER Too Cheap Here?",
+              "text": "‘The Market Is Often Wrong,’ Says Elon Musk About Memory Makers’ Valuations. Micron Just Rose 7% Ahead of Its Earnings Report",
               "sentiment": 0
             },
             {
-              "text": "Tesla Stocks Climb 3.51% After EU Member States Back Assisted Driving Bloc-Wide",
+              "text": "Hedge Fund Short Participation in Six Magnificent Seven Stocks Hits 2026 Highs Amid AI Sell-Off, According to Data Insights",
+              "sentiment": 0
+            },
+            {
+              "text": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
+              "sentiment": 0.2
+            },
+            {
+              "text": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
+              "sentiment": 0
+            },
+            {
+              "text": "Tesla Stock Rises on Major EU Breakthrough Across 27 Countries",
+              "sentiment": 0.6
+            },
+            {
+              "text": "XLY ETF: How Much Rides On Amazon And Tesla?",
+              "sentiment": 0
+            },
+            {
+              "text": "Jim Cramer: SpaceX Was “Dead Right to Pass.” Starlink Alone Out-Earned All of Tesla More Than 3x in Q3",
               "sentiment": 0
             }
           ]
@@ -700,7 +700,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-16T02:42:05.565Z"
+      "computedAt": "2026-12-16T17:39:27.794Z"
     }
   ]
 }
