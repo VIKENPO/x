@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-12-21T16:24:38.937Z",
+    "nextMarketOpenMadrid": "2026-12-22T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 75,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 730.31,
+            "previousClose": 712.46,
+            "changeRatio": 0.025054038121438266,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:12.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": 0.2933333333333334,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Why the AI rally is accelerating",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Following Lightbridge And Meta News Is Oklo (OKLO) Still Below Fair Value?",
+                "sentiment": 0
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "If OpenAI Doesn’t Have IPO, Anthropic Will Soar",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Six catalysts contributing to Nvidia's latest stock rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Oracle stock rises on AI trade optimism, US government data initiative",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Do Investors See Santa Claus? Pre-Markets Up",
+                "sentiment": 0.2
+              },
+              {
+                "text": "‘Big Short’ Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
+                "sentiment": 0
+              },
+              {
+                "text": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
+                "sentiment": 0
+              },
+              {
+                "text": "2 Signals That Will Determine Whether PFF’s Income Holds Up in 2027",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Miami Agency Raging Agency Helps Red Light Bed Maker Trifecta Light Close Its First High-Ticket Bed Sale from Meta Ads in Two and a Half Weeks",
+                "sentiment": 0
+              },
+              {
+                "text": "SAIL Announces Expansion of Leadership and Membership with Three Leading Global Technology Companies",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Is Reddit Stock Paying You Enough For The Swings?",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.927Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 63,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 267.37,
+            "previousClose": 264.38,
+            "changeRatio": 0.011309478780543192,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": 0.24666666666666667,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Oklo Rises 4%, NuScale Up 0.5% as Amazon Backs 12-Reactor X-energy Plant at Vistra’s Beaver Valley",
+                "sentiment": 0.3
+              },
+              {
+                "text": "These 3 Stocks Could Be Bigger Winners Than Investors Expect",
+                "sentiment": 0
+              },
+              {
+                "text": "Jeff Bezos calls AI a bubble as Amazon spends $77B in a quarter",
+                "sentiment": 0
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "If OpenAI Doesn’t Have IPO, Anthropic Will Soar",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Why nuclear power is the next frontier of the AI boom",
+                "sentiment": 0
+              },
+              {
+                "text": "Bill Ackman Is Headed for His Worst Year in a Decade",
+                "sentiment": 0
+              },
+              {
+                "text": "Six catalysts contributing to Nvidia's latest stock rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+                "sentiment": 0
+              },
+              {
+                "text": "Cars.com Climbs, Alphabet Gains on New Model | Stock Movers",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN",
+                "sentiment": 0
+              },
+              {
+                "text": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
+                "sentiment": 0
+              },
+              {
+                "text": "Amazon Stock Climbs on Major Nuclear Energy Deal",
+                "sentiment": 0
+              },
+              {
+                "text": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+                "sentiment": 0.2
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.929Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 59,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 341.04,
+            "previousClose": 337.76,
+            "changeRatio": 0.009711037423022352,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": -0.04666666666666666,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Is SPUS Worth Buying After A 10% Drop?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "MP vs. UUUU: Which Rare Earth Stock is a Better Pick Now?",
+                "sentiment": 0
+              },
+              {
+                "text": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN",
+                "sentiment": 0
+              },
+              {
+                "text": "Micron Made More Than Apple and Google Last Quarter, and It Wasn’t Even Close",
+                "sentiment": 0
+              },
+              {
+                "text": "AI Solution for Blind People, Hiding in Plain Sight",
+                "sentiment": 0
+              },
+              {
+                "text": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Google’s Cloud Business Could Change How Investors Value Alphabet",
+                "sentiment": 0
+              },
+              {
+                "text": "XIOS/3 Unveils the Format AI Will Write Software in, Instead of Code",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Yorkville Ives picks five tech stocks for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple lawsuit: How to claim part of $250m iPhone 16 settlement",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
+                "sentiment": 0
+              },
+              {
+                "text": "Prediction: This Will Be Taiwan Semiconductor's Stock Price at the End of 2027",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.898Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 77,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 292.16,
+            "previousClose": 282.49,
+            "changeRatio": 0.0342313002230168,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": 0.1733333333333333,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Alphabet's Shares Are Down 16% in 2026, but 1 Analyst Thinks the Stock Has 27% Upside. Time to Buy?",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Is SPUS Worth Buying After A 10% Drop?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Berkshire Hathaway now owns 10% of Delta Air Lines",
+                "sentiment": 0
+              },
+              {
+                "text": "Why the AI rally is accelerating",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "If OpenAI Doesn’t Have IPO, Anthropic Will Soar",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'",
+                "sentiment": 0
+              },
+              {
+                "text": "Top 3 Streaming Stocks to Tap Rising Demand for Digital Content",
+                "sentiment": 0.3
+              },
+              {
+                "text": "Address Autocomplete AI Market Forecast to Grow from $1.79 Billion (2026) to $3.1 Billion by 2030, Profiling Google, Microsoft, Experian & 21 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Six catalysts contributing to Nvidia's latest stock rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Futures up as Nvidia and Alphabet fuel rally, OpenAI stops training of experimental model",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Oracle stock rises on AI trade optimism, US government data initiative",
+                "sentiment": 0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.934Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 74,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 464.73,
+            "previousClose": 452.15,
+            "changeRatio": 0.02782262523498848,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": 0.08,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Microsoft boss warns AI cyberattacks risk imposing a ‘permanent tax on the world’",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Office Productivity Applications Market Forecast to Grow from $59.7 Billion (2026) to $92.64 Billion by 2030, Profiling Microsoft, Google, Apple & 17 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Is SPUS Worth Buying After A 10% Drop?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Software Infrastructure Market Forecast to Grow from $21.84 Billion (2026) to $34.65 Billion by 2030, Profiling AWS, Microsoft, Google & 22 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "AI Can Really, Really Take Your Job, And Cripple The Economy",
+                "sentiment": 0
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "If OpenAI Doesn’t Have IPO, Anthropic Will Soar",
+                "sentiment": 0.8
+              },
+              {
+                "text": "CoreStack Recognized as a 'Emerging Leaders' in the Cloud FinOps Market by MarketsandMarkets™ 360Quadrants Platform",
+                "sentiment": 0
+              },
+              {
+                "text": "AI-Powered Demand Forecasting Market Forecast to Grow from $6.95 Billion (2026) to $15.89 Billion by 2030, Profiling Microsoft, SAP, Blue Yonder & 18 Other Key Players",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Generative AI in BFSI Market Forecast to Grow from $2.36 Billion (2025) to $26.67 Billion by 2035, Profiling Microsoft, AWS, IBM & Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Trustworthy Artificial Intelligence Market Forecast to Grow from $3.33 Billion (2026) to $9.98 Billion by 2030, Profiling Microsoft, IBM, Anthropic & 17 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Bill Ackman Is Headed for His Worst Year in a Decade",
+                "sentiment": 0
+              },
+              {
+                "text": "Address Autocomplete AI Market Forecast to Grow from $1.79 Billion (2026) to $3.1 Billion by 2030, Profiling Google, Microsoft, Experian & 21 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "AI in Workplace Automation Market Forecast to Grow from $332.50 Billion (2026) to $932.86 Billion by 2030, Profiling Microsoft, ServiceNow, UiPath & 27 Other Key Players",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.937Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 52,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 141.42,
+            "previousClose": 141.22,
+            "changeRatio": 0.0014162299957512295,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:15.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": -0.03333333333333331,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Lutnick Says Nvidia Could Face “Huge Amounts of Money” in Fines if Its Customer Vetting Failed. Now Senators Want Its Chairman and Top Lawyer to Testify",
+                "sentiment": 0
+              },
+              {
+                "text": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Dan Niles Dumps Nvidia Stock and Warns of $8.4 Billion in AI Losses",
+                "sentiment": -0.5
+              },
+              {
+                "text": "Chip-equipment stocks slide as House readies vote on Senate’s China chip bill",
+                "sentiment": 0
+              },
+              {
+                "text": "Nvidia Stock Fell 50% in 10 Weeks. Here’s How Long It Could Take to Recover, According to History.",
+                "sentiment": 0
+              },
+              {
+                "text": "BC-Most Active Stocks",
+                "sentiment": 0
+              },
+              {
+                "text": "Alphabet's Shares Are Down 16% in 2026, but 1 Analyst Thinks the Stock Has 27% Upside. Time to Buy?",
+                "sentiment": -0.2
+              },
+              {
+                "text": "Is SPUS Worth Buying After A 10% Drop?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Is Nvidia Stock Heading Below $100? Here's My Honest Answer.",
+                "sentiment": 0
+              },
+              {
+                "text": "How SCHD Held Up in the 2020 Crash and the 2022 Bear Market, and What That Means for 2027",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Should Investors Buy Sandisk Stock in 2027?",
+                "sentiment": 0
+              },
+              {
+                "text": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
+                "sentiment": 0
+              },
+              {
+                "text": "Rivian Will Outperform Lucid in 2027, and Its Homegrown AI Chip Is the Big Reason Why",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.932Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 55,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 394.39,
+            "previousClose": 393.33,
+            "changeRatio": 0.0026949380926957066,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:13.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 730.59,
+            "previousClose": 727.39,
+            "changeRatio": 0.0043992906143884925,
+            "source": "finnhub",
+            "asOf": "2026-12-21T16:24:14.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": 0.13333333333333333,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Is SPUS Worth Buying After A 10% Drop?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Why the AI rally is accelerating",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Ways to survive the AI trade in 2027, catalysts to Nvidia rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Dan Niles is skipping Nvidia for 2027: 'I don't want headwinds'",
+                "sentiment": 0
+              },
+              {
+                "text": "Embodied AI Market Forecast to Grow from $3.02 Billion (2025) to $11.95 Billion by 2035, Profiling NVIDIA, Tesla, Boston Dynamics & Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Can Rivian's R2 Savings Outrun Rising Part Costs?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Six catalysts contributing to Nvidia's latest stock rally",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Automotive 48V Low-Voltage Power Distribution Network Report 2026: Large-Scale Adoption Expected to Reach Inflection Point Between 2028 and 2030, Profiling Bosch, NXP, Infineon & 44 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Humanoid Robot Market Forecast to Grow from $890 Million (2025) to $554 Billion by 2040, Profiling Figure AI, Tesla, Boston Dynamics & 27 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Home Energy Management Systems Installed Base in Europe and North America Forecast to Grow from 6.0 Million (2025) to 14.2 Million by 2030, Profiling Tesla, Enphase Energy, Sonnen & 78 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Global Physical AI Market Report 2027-2040 Maps Robotics, Autonomous Mobility and Humanoid Adoption, Profiling NVIDIA, Tesla, Boston Dynamics & 658 Other Key Players",
+                "sentiment": 0
+              },
+              {
+                "text": "Only These 3 Magnificent 7 Stocks Are Up in 2026",
+                "sentiment": 0.2
+              },
+              {
+                "text": "What Must Be True To Buy Tesla Stock Now?",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk spent an entire lunch telling Charlie Munger why BYD would fail. That same day, Munger doubled his bet",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-21T16:24:38.935Z"
+      }
+    ]
+  }
+]
