@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T14:22:48.714Z",
-  "nextMarketOpenMadrid": "2026-12-25T14:30:00.000Z",
+  "generatedAt": "2026-12-25T19:57:54.828Z",
+  "nextMarketOpenMadrid": "2026-12-28T14:30:00.000Z",
   "scores": [
     {
       "symbol": "META",
@@ -10,26 +10,42 @@
       "breakdown": {
         "quote": {
           "symbol": "META",
-          "price": 736.89,
+          "price": 736.93,
           "previousClose": 730.22,
-          "changeRatio": 0.009134233518665552,
+          "changeRatio": 0.009189011530771443,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "META",
-          "averageSentiment": 0.006666666666666665,
+          "averageSentiment": -0.02666666666666667,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "Prediction: This Stock Could Double by the End of 2027",
+              "sentiment": 0
+            },
+            {
+              "text": "Dad Is 74 and Keeps $600,000 in CDs at the Bank Down the Street for Less Than 2%. A 10-Year Treasury Pays About 5%, or $19,000 More a Year. He Says He Sleeps Fine. Is He Wrong?",
+              "sentiment": -0.3
+            },
+            {
+              "text": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+              "sentiment": 0
+            },
+            {
+              "text": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+              "sentiment": 0
+            },
             {
               "text": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
               "sentiment": 0
@@ -45,6 +61,10 @@
             {
               "text": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
               "sentiment": 0
+            },
+            {
+              "text": "Robinhood Is Up 17% in a Month. Are AI Trading Agents Really That Good?",
+              "sentiment": 0.2
             },
             {
               "text": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
@@ -69,26 +89,6 @@
             {
               "text": "Apple reclaims title as most valuable company, re-approaches $5T",
               "sentiment": 0
-            },
-            {
-              "text": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-              "sentiment": 0.4
-            },
-            {
-              "text": "Dan Ives' Bold Google Stock Forecast Hinges on Two Bets",
-              "sentiment": 0
-            },
-            {
-              "text": "Worrying News For Meta Stock Fans",
-              "sentiment": 0
-            },
-            {
-              "text": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
-              "sentiment": 0
-            },
-            {
-              "text": "When Do I Have to Start Taking IRA Withdrawals?",
-              "sentiment": 0
             }
           ]
         },
@@ -100,7 +100,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.704Z"
+      "computedAt": "2026-12-25T19:57:54.826Z"
     },
     {
       "symbol": "AMZN",
@@ -110,32 +110,52 @@
       "breakdown": {
         "quote": {
           "symbol": "AMZN",
-          "price": 274.21,
+          "price": 274.25,
           "previousClose": 273.24,
-          "changeRatio": 0.0035499926804273547,
+          "changeRatio": 0.0036963841311667064,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "AMZN",
-          "averageSentiment": 0.01333333333333333,
+          "averageSentiment": 0.02666666666666667,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+              "sentiment": 0
+            },
+            {
+              "text": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
+              "sentiment": 0
+            },
+            {
+              "text": "X-Energy's Q3: An Early Permit and a 12-Unit Deal",
+              "sentiment": 0
+            },
+            {
+              "text": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+              "sentiment": 0
+            },
             {
               "text": "Opinion: AI Debt Issuance Has “Finished With the First Period” of Three. Expect Far More Bonds From Meta and Oracle",
               "sentiment": 0
             },
             {
               "text": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
+              "sentiment": 0
+            },
+            {
+              "text": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
               "sentiment": 0
             },
             {
@@ -159,35 +179,15 @@
               "sentiment": 0
             },
             {
+              "text": "MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April",
+              "sentiment": -0.2
+            },
+            {
+              "text": "EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition Could Create New Risks",
+              "sentiment": -0.4
+            },
+            {
               "text": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-              "sentiment": 0
-            },
-            {
-              "text": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
-              "sentiment": -0.4
-            },
-            {
-              "text": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-              "sentiment": 0
-            },
-            {
-              "text": "Bull of the Day: Marvell Technology (MRVL)",
-              "sentiment": 0
-            },
-            {
-              "text": "5 Stocks That Will Make You Rich Over the Next 5 Years",
-              "sentiment": 0
-            },
-            {
-              "text": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-              "sentiment": -0.4
-            },
-            {
-              "text": "Beloved toy retailer's comeback draws cheers from billionaire twins",
-              "sentiment": 0
-            },
-            {
-              "text": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
               "sentiment": 0
             }
           ]
@@ -200,7 +200,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.710Z"
+      "computedAt": "2026-12-25T19:57:54.828Z"
     },
     {
       "symbol": "AAPL",
@@ -210,26 +210,30 @@
       "breakdown": {
         "quote": {
           "symbol": "AAPL",
-          "price": 345.67,
+          "price": 345.71,
           "previousClose": 342.43,
-          "changeRatio": 0.009461787810647458,
+          "changeRatio": 0.009578600005840529,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "AAPL",
-          "averageSentiment": 0.2,
+          "averageSentiment": 0.17333333333333334,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.",
+              "sentiment": 0
+            },
             {
               "text": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
               "sentiment": 0
@@ -285,10 +289,6 @@
             {
               "text": "Apple reclaims title as most valuable company, re-approaches $5T",
               "sentiment": 0
-            },
-            {
-              "text": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-              "sentiment": 0.4
             }
           ]
         },
@@ -300,7 +300,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.699Z"
+      "computedAt": "2026-12-25T19:57:54.822Z"
     },
     {
       "symbol": "GOOGL",
@@ -310,26 +310,50 @@
       "breakdown": {
         "quote": {
           "symbol": "GOOGL",
-          "price": 292.91,
+          "price": 292.95,
           "previousClose": 289.42,
-          "changeRatio": 0.012058599958537796,
+          "changeRatio": 0.012196807407919192,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "GOOGL",
-          "averageSentiment": 0.04,
+          "averageSentiment": 0.04666666666666666,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "Prediction: This Stock Could Double by the End of 2027",
+              "sentiment": 0
+            },
+            {
+              "text": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+              "sentiment": 0
+            },
+            {
+              "text": "NIQ Q3: Google Partnership and a New Buyback",
+              "sentiment": 0.5
+            },
+            {
+              "text": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+              "sentiment": 0
+            },
+            {
+              "text": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+              "sentiment": 0
+            },
+            {
+              "text": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+              "sentiment": 0
+            },
             {
               "text": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
               "sentiment": 0
@@ -359,36 +383,12 @@
               "sentiment": 0
             },
             {
+              "text": "EXCLUSIVE: America Is ‘Far Too Dependent’ on Elon Musk’s SpaceX — Expert Warns Starship Transition Could Create New Risks",
+              "sentiment": -0.4
+            },
+            {
               "text": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
               "sentiment": 0.6
-            },
-            {
-              "text": "Alphabet’s TPU Chips “Could Be the New AWS.” That’s Bad News for Nvidia’s Pricing Power",
-              "sentiment": 0
-            },
-            {
-              "text": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-              "sentiment": 0
-            },
-            {
-              "text": "Data Center Load Could “Grow by 50% or More” at Berkshire’s Iowa Utility. Berkshire Has an AI Play After All",
-              "sentiment": 0
-            },
-            {
-              "text": "Bull of the Day: Marvell Technology (MRVL)",
-              "sentiment": 0
-            },
-            {
-              "text": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
-              "sentiment": 0
-            },
-            {
-              "text": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
-              "sentiment": 0
-            },
-            {
-              "text": "Why Alphabet Ranked Seventh Despite English Capital’s $12.1 Million Stake",
-              "sentiment": 0
             }
           ]
         },
@@ -400,7 +400,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.712Z"
+      "computedAt": "2026-12-25T19:57:54.827Z"
     },
     {
       "symbol": "MSFT",
@@ -410,26 +410,50 @@
       "breakdown": {
         "quote": {
           "symbol": "MSFT",
-          "price": 466.63,
+          "price": 466.67,
           "previousClose": 460.21,
-          "changeRatio": 0.013950153190934608,
+          "changeRatio": 0.014037070033245771,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "MSFT",
-          "averageSentiment": 0.004444444444444444,
+          "averageSentiment": 0.044444444444444446,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "VIG Pays Quarterly. WisdomTree’s $16 Billion Dividend Growth ETF Pays Every Month and Has Averaged About 12.5% a Year Since 2013",
+              "sentiment": 0.4
+            },
+            {
+              "text": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+              "sentiment": 0
+            },
+            {
+              "text": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+              "sentiment": 0
+            },
+            {
+              "text": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+              "sentiment": 0
+            },
+            {
+              "text": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
+              "sentiment": 0.4
+            },
+            {
+              "text": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
+              "sentiment": 0
+            },
             {
               "text": "This Week In Cloud AI - Securing AI: CoreWeave Partners With Bastille For Data Protection",
               "sentiment": 0
@@ -465,30 +489,6 @@
             {
               "text": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock",
               "sentiment": -0.8
-            },
-            {
-              "text": "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
-              "sentiment": 0
-            },
-            {
-              "text": "Bull of the Day: Marvell Technology (MRVL)",
-              "sentiment": 0
-            },
-            {
-              "text": "Trump Moves to Curb White-Collar Job Offshoring, Puts Kroger, Microsoft Under Scrutiny",
-              "sentiment": 0
-            },
-            {
-              "text": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
-              "sentiment": 0
-            },
-            {
-              "text": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
-              "sentiment": 0.6
-            },
-            {
-              "text": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
-              "sentiment": -0.4
             }
           ]
         },
@@ -500,94 +500,94 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.708Z"
+      "computedAt": "2026-12-25T19:57:54.816Z"
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "bullishProbability": 58,
+      "bullishProbability": 59,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "NVDA",
-          "price": 141.83,
+          "price": 141.86,
           "previousClose": 140.81,
-          "changeRatio": 0.0072438037071231465,
+          "changeRatio": 0.007456856757332656,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "NVDA",
-          "averageSentiment": -0.03333333333333333,
+          "averageSentiment": 0.04000000000000001,
           "sampleSize": 15,
           "items": [
             {
-              "text": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch",
+              "text": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
               "sentiment": 0
             },
             {
-              "text": "SpaceX’s GPU “Payback Period Is So Short” Its Chips Pay for Themselves in a Year, per Travis Kalanick. What’s the Catch?",
-              "sentiment": 0
-            },
-            {
-              "text": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
-              "sentiment": 0
-            },
-            {
-              "text": "CoreWeave Is Down Over 20% in 2026. Is It a Buy for 2027 or a Value Trap?",
-              "sentiment": -0.2
-            },
-            {
-              "text": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027",
+              "text": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
               "sentiment": 0.2
             },
             {
-              "text": "Looking for Income Investments? Look at This Sector.",
+              "text": "$10,000 in AMD Became $22,460 in 2026. The Same in Nvidia Is $7,600",
               "sentiment": 0
             },
             {
-              "text": "Opinion: A Capex Slowdown Is “Enough to Send the Stocks Down Another 25%.” Nvidia Holders Need Hyperscalers to Keep Spending",
-              "sentiment": -0.2
-            },
-            {
-              "text": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now",
+              "text": "Should NuScale Investors Worry About a Reverse Split in 2027?",
               "sentiment": 0
             },
             {
-              "text": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-              "sentiment": 0.1
+              "text": "If a Bear Market Is Coming, History Says Investors Who Avoid This 1 Mistake Will Win Out",
+              "sentiment": 0.4
             },
             {
-              "text": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
+              "text": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
               "sentiment": 0
             },
             {
-              "text": "If You'd Invested $1,000 in Carnival Stock at Its 2020 Low, Here's What You'd Have Today",
+              "text": "2 Dividend Stocks to Buy Now and Never Sell",
               "sentiment": 0
             },
             {
-              "text": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher",
-              "sentiment": 0.6
-            },
-            {
-              "text": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
+              "text": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow?",
               "sentiment": 0
             },
             {
-              "text": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
-              "sentiment": -1
+              "text": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
+              "sentiment": 0
             },
             {
-              "text": "Elon Musk And Jeff Bezos Got $372 Billion Richer In 2026. That's About $727,000 Every Minute.",
+              "text": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen",
+              "sentiment": 0
+            },
+            {
+              "text": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+              "sentiment": 0
+            },
+            {
+              "text": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+              "sentiment": 0
+            },
+            {
+              "text": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+              "sentiment": 0
+            },
+            {
+              "text": "Nvidia’s Worst Quarter Since 2022 Could End in a Bull Market",
+              "sentiment": 0
+            },
+            {
+              "text": "Robinhood's Retail Investors Have Picked Their Favorite Stock for 2027: It's Historically Cheap, but Comes With an Enormous Catch",
               "sentiment": 0
             }
           ]
@@ -600,36 +600,48 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.714Z"
+      "computedAt": "2026-12-25T19:57:54.814Z"
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
-      "bullishProbability": 52,
+      "bullishProbability": 53,
       "confidence": 85,
       "breakdown": {
         "quote": {
           "symbol": "TSLA",
-          "price": 393.52,
+          "price": 393.56,
           "previousClose": 394.02,
-          "changeRatio": -0.0012689711182173494,
+          "changeRatio": -0.0011674534287599095,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "marketProxy": {
           "symbol": "SPY",
-          "price": 740.23,
+          "price": 740.27,
           "previousClose": 734.44,
-          "changeRatio": 0.007883557540438924,
+          "changeRatio": 0.00793802080496695,
           "source": "finnhub",
           "asOf": "2026-12-24T21:00:00.000Z"
         },
         "news": {
           "source": "news",
           "symbol": "TSLA",
-          "averageSentiment": 0.05333333333333334,
+          "averageSentiment": 0.10666666666666667,
           "sampleSize": 15,
           "items": [
+            {
+              "text": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+              "sentiment": 0
+            },
+            {
+              "text": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+              "sentiment": 0.8
+            },
+            {
+              "text": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math",
+              "sentiment": 0
+            },
             {
               "text": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
               "sentiment": 0.8
@@ -677,18 +689,6 @@
             {
               "text": "Tesla Delivers First $29,990 Cybercab to Private Customer",
               "sentiment": 0
-            },
-            {
-              "text": "Elon Musk Delivers on Major Tesla Promise Before 2027",
-              "sentiment": 0
-            },
-            {
-              "text": "Tesla Sells First Cybercab to a Private Buyer at $29,990 Plus Monthly Fee",
-              "sentiment": 0
-            },
-            {
-              "text": "Value ETF IUSV Nearly Tripled $100,000 In 10 Years",
-              "sentiment": 0
             }
           ]
         },
@@ -700,7 +700,7 @@
           "items": []
         }
       },
-      "computedAt": "2026-12-25T14:22:48.707Z"
+      "computedAt": "2026-12-25T19:57:54.804Z"
     }
   ]
 }
