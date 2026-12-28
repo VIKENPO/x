@@ -1,0 +1,708 @@
+[
+  {
+    "generatedAt": "2026-12-28T17:21:06.791Z",
+    "nextMarketOpenMadrid": "2026-12-29T14:30:00.000Z",
+    "scores": [
+      {
+        "symbol": "META",
+        "name": "Meta Platforms, Inc.",
+        "bullishProbability": 41,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "META",
+            "price": 729.29,
+            "previousClose": 736.89,
+            "changeRatio": -0.010313615329289342,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:27.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "META",
+            "averageSentiment": 0.07555555555555556,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
+                "sentiment": 0.33333333333333337
+              },
+              {
+                "text": "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win",
+                "sentiment": 0.4
+              },
+              {
+                "text": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Spends $104 Billion. Would Halving It Help?",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
+                "sentiment": 0
+              },
+              {
+                "text": "Selling Old Apple Can Cost More Than It Protects",
+                "sentiment": 0
+              },
+              {
+                "text": "In 2027, we'll become bot bosses",
+                "sentiment": 0
+              },
+              {
+                "text": "META near-term technical setup: bullish trend, crowded oscillators",
+                "sentiment": 0.8
+              },
+              {
+                "text": "Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened",
+                "sentiment": 0
+              },
+              {
+                "text": "OpenAI's AI agents held a virtual wedding, made a 'daughter'",
+                "sentiment": 0
+              },
+              {
+                "text": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+                "sentiment": 0
+              },
+              {
+                "text": "Bad News for Anthropic: The Top 20 Models Are Interchangeable for Companies, per Kai-Fu Lee",
+                "sentiment": 0
+              },
+              {
+                "text": "'Every Market Moniker Has a Half-Life': Top Strategist Says the Magnificent 7 May Have 'Run Its Course' as Nvidia, Tesla, Alphabet and Microsoft Slide and Only 3 Stocks Stay in the Green",
+                "sentiment": 0
+              },
+              {
+                "text": "'No Wonder the Public Hates Data Centers': Top Analyst Warns AI Boom Is Driving Down Nearby Home Values",
+                "sentiment": -0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "META",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.645Z"
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com, Inc.",
+        "bullishProbability": 48,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AMZN",
+            "price": 273.88,
+            "previousClose": 274.21,
+            "changeRatio": -0.001203457204332388,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AMZN",
+            "averageSentiment": 0.01333333333333333,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Musk: Grok 1.8T Is “Meeting or Exceeding” Every Public AI Model at Chip Design. That’s a Threat to Anthropic’s Lead",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Spends $104 Billion. Would Halving It Help?",
+                "sentiment": 0
+              },
+              {
+                "text": "Generac Stock At $240: Is The Storm A Reason?",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Even on the Worst Day to Buy Amazon in the Dot-Com Bubble, $1,000 Still Became More Than $45,000",
+                "sentiment": 0
+              },
+              {
+                "text": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
+                "sentiment": 0.3
+              },
+              {
+                "text": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI",
+                "sentiment": 0
+              },
+              {
+                "text": "Why CVS Health Stock Costs Less Than Slower-Growing Peers",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened",
+                "sentiment": 0
+              },
+              {
+                "text": "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Musk: Grok’s Training Speed Is Up “~50X Since June,” “Albeit From a Weak Base.” Can Anthropic Stay Ahead?",
+                "sentiment": -0.1
+              },
+              {
+                "text": "Prediction: Vistra's Amazon Deal Could Start Changing the Story in 2027.",
+                "sentiment": 0
+              },
+              {
+                "text": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
+                "sentiment": 0
+              },
+              {
+                "text": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+                "sentiment": -0.4
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AMZN",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.791Z"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "bullishProbability": 46,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "AAPL",
+            "price": 344.44,
+            "previousClose": 345.67,
+            "changeRatio": -0.0035583070558625803,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:31.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "AAPL",
+            "averageSentiment": 0.03555555555555556,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
+                "sentiment": 0.33333333333333337
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here’s Why",
+                "sentiment": 0
+              },
+              {
+                "text": "US strikes Cuba, Chip Act to become law, Singapore charges Megaspeed",
+                "sentiment": 0
+              },
+              {
+                "text": "Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It",
+                "sentiment": 0
+              },
+              {
+                "text": "IRA Deadline: Sell Apple Stock Or Move The Shares?",
+                "sentiment": 0
+              },
+              {
+                "text": "For Apple Stock, Memory Costs Matter More Than Demand",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Qualcomm Owners Should Worry More About Phones Than Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Selling Old Apple Can Cost More Than It Protects",
+                "sentiment": 0
+              },
+              {
+                "text": "In 2027, we'll become bot bosses",
+                "sentiment": 0
+              },
+              {
+                "text": "He Gets His Best Ideas on His Bike, and at 65 One Is That a Man Who Rides 100 Miles a Week Can Skip Medicare Part B. A Driver’s Open Car Door Proves Him Wrong",
+                "sentiment": 0
+              },
+              {
+                "text": "Mizuho’s Klein shares his top tech stock picks and avoids for 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+                "sentiment": 0
+              },
+              {
+                "text": "Lamborghini sells 10,000+ cars a year: Why its CEO says no to EVs",
+                "sentiment": 0
+              },
+              {
+                "text": "Investors Are Quietly Betting Against an S&P 500 Ruled by Giants",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "AAPL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.639Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "bullishProbability": 41,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "GOOGL",
+            "price": 289.63,
+            "previousClose": 292.91,
+            "changeRatio": -0.01119797890136912,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:30.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "GOOGL",
+            "averageSentiment": 0.08888888888888889,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Broadcom Growth Potential 'Transformational' Amid Rising Custom AI Chip Demand, Tigress Financial Says",
+                "sentiment": 0.33333333333333337
+              },
+              {
+                "text": "Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win",
+                "sentiment": 0.4
+              },
+              {
+                "text": "The Best Quantum Computing Stock to Buy With $500 Right Now",
+                "sentiment": 0
+              },
+              {
+                "text": "AI model picks top 6 stocks to own in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "Musk: Grok 3.6T, “Just a Few Days In,” Will “Clearly Be Much Better” Than 1.8T. Can Alphabet Stay Ahead?",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
+                "sentiment": 0
+              },
+              {
+                "text": "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
+                "sentiment": -0.6
+              },
+              {
+                "text": "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
+                "sentiment": 0
+              },
+              {
+                "text": "For Apple Stock, Memory Costs Matter More Than Demand",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
+                "sentiment": 0.6
+              },
+              {
+                "text": "In 2027, we'll become bot bosses",
+                "sentiment": 0
+              },
+              {
+                "text": "Micron Also Traded at 4 Times Forward Earnings in 2018, and Here’s What Happened",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "GOOGL",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.640Z"
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corporation",
+        "bullishProbability": 48,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "MSFT",
+            "price": 465.82,
+            "previousClose": 466.63,
+            "changeRatio": -0.001735850673981532,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "MSFT",
+            "averageSentiment": 0.05333333333333334,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win",
+                "sentiment": 0.4
+              },
+              {
+                "text": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
+                "sentiment": 0
+              },
+              {
+                "text": "Meta Spends $104 Billion. Would Halving It Help?",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "Digital Infrastructure World and Open Compute Project Foundation Unite Industry Leaders to Advance Megawatt-Scale AI Infrastructure",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here’s Why",
+                "sentiment": 0
+              },
+              {
+                "text": "Do You Already Own $42,000 Of Nvidia And Anthropic?",
+                "sentiment": 0
+              },
+              {
+                "text": "Hacks and outages push investors to price in companies’ tech dependence",
+                "sentiment": 0
+              },
+              {
+                "text": "Inflation Could Fall To Near 2%. Buy Long Bonds?",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Microsoft vs. Alibaba: Which AI Cloud Stock Has an Edge Right Now?",
+                "sentiment": 0
+              },
+              {
+                "text": "For Apple Stock, Memory Costs Matter More Than Demand",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
+                "sentiment": 0.6
+              },
+              {
+                "text": "In 2027, we'll become bot bosses",
+                "sentiment": 0
+              },
+              {
+                "text": "Oracle Stock Shows Where An AI Bubble Would Burst",
+                "sentiment": 0
+              },
+              {
+                "text": "Burn $33.5B in Cash or Bank $18.6B? Amazon vs. Microsoft Just Exposed Who’s Actually Paying for AI",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "MSFT",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.766Z"
+      },
+      {
+        "symbol": "NVDA",
+        "name": "NVIDIA Corporation",
+        "bullishProbability": 39,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "NVDA",
+            "price": 140.35,
+            "previousClose": 141.83,
+            "changeRatio": -0.010435027850243377,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "NVDA",
+            "averageSentiment": -0.11999999999999998,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Trump Refused To Sign AI Chip Export Bill. But Nvidia's Blackwell Chip Sales To China Still Face a Ban From Jan. 1.",
+                "sentiment": 0
+              },
+              {
+                "text": "After Its CEO Reversal, Could NVIDIA Stock Swing Big?",
+                "sentiment": 0
+              },
+              {
+                "text": "Michael Burry Sends Stark Warning on Netflix Stock",
+                "sentiment": -0.6
+              },
+              {
+                "text": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
+                "sentiment": 0
+              },
+              {
+                "text": "BC-Most Active Stocks",
+                "sentiment": 0
+              },
+              {
+                "text": "Disney cuts health coverage for some employee spouses starting in 2027",
+                "sentiment": -0.4
+              },
+              {
+                "text": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+                "sentiment": -0.4
+              },
+              {
+                "text": "History Says the Market Could Face Turmoil in 2027. 2 Strategies Can Turn Adversity Into Opportunity.",
+                "sentiment": 0
+              },
+              {
+                "text": "How Much Nvidia Stock Is Too Much?",
+                "sentiment": 0
+              },
+              {
+                "text": "Stock Of The Year: Apple",
+                "sentiment": 0
+              },
+              {
+                "text": "These 2 ETFs Offer Very Different Ways to Play Nvidia in 2027",
+                "sentiment": 0
+              },
+              {
+                "text": "US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
+                "sentiment": -0.4
+              },
+              {
+                "text": "2027 expectations in markets, AI, and healthcare",
+                "sentiment": 0
+              },
+              {
+                "text": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+                "sentiment": 0
+              },
+              {
+                "text": "Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027. Here’s Why",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "NVDA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.785Z"
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla, Inc.",
+        "bullishProbability": 27,
+        "confidence": 85,
+        "breakdown": {
+          "quote": {
+            "symbol": "TSLA",
+            "price": 382.19,
+            "previousClose": 393.52,
+            "changeRatio": -0.02879142102053259,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "marketProxy": {
+            "symbol": "SPY",
+            "price": 737.52,
+            "previousClose": 740.23,
+            "changeRatio": -0.0036610242762385153,
+            "source": "finnhub",
+            "asOf": "2026-12-28T17:20:32.000Z"
+          },
+          "news": {
+            "source": "news",
+            "symbol": "TSLA",
+            "averageSentiment": 0.10666666666666667,
+            "sampleSize": 15,
+            "items": [
+              {
+                "text": "Waymo’s Last Valuation Now Matches All of Uber. Time to Buy Uber Stock?",
+                "sentiment": 0
+              },
+              {
+                "text": "Uber Fell 25.6% in 2026 While Operating Profit Rose 30%. Are Robotaxis Already Priced In?",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Michael Burry Puts Uber in His “Fat Pitches” Zone. AI Robotaxis Don’t Scare Him",
+                "sentiment": 0
+              },
+              {
+                "text": "If Stocks Gain $1 Trillion, Poorer Homes Get $66",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Europe's EV Market Heating Up: 4 Automakers to Watch in 2027",
+                "sentiment": 0.2
+              },
+              {
+                "text": "Wall Street Expects About 479,600 Tesla Deliveries. Here’s What It Would Take for a Record Year",
+                "sentiment": 0.6
+              },
+              {
+                "text": "Elon Musk’s Optimus has a 50,000-robot problem",
+                "sentiment": 0
+              },
+              {
+                "text": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
+                "sentiment": 0
+              },
+              {
+                "text": "Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts",
+                "sentiment": -0.4
+              },
+              {
+                "text": "3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+                "sentiment": 0
+              },
+              {
+                "text": "Tesla (NASDAQ:TSLA) Combines Strong Growth With a Constructive Technical Setup",
+                "sentiment": 0.4
+              },
+              {
+                "text": "Tilson Flips to Cybercab Bull. Uber Has a Problem: Austin Cybercab Fares Fell 28% in a Day",
+                "sentiment": 0
+              },
+              {
+                "text": "'Every Market Moniker Has a Half-Life': Top Strategist Says the Magnificent 7 May Have 'Run Its Course' as Nvidia, Tesla, Alphabet and Microsoft Slide and Only 3 Stocks Stay in the Green",
+                "sentiment": 0
+              },
+              {
+                "text": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+                "sentiment": 0
+              },
+              {
+                "text": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
+                "sentiment": 0
+              }
+            ]
+          },
+          "reddit": {
+            "source": "reddit",
+            "symbol": "TSLA",
+            "averageSentiment": 0,
+            "sampleSize": 0,
+            "items": []
+          }
+        },
+        "computedAt": "2026-12-28T17:21:06.637Z"
+      }
+    ]
+  }
+]
